@@ -1,0 +1,317 @@
+[
+  {
+    "id": "m-1",
+    "conversationId": "c-1",
+    "from": "Karin Bergström (v.h. Elias)",
+    "timestamp": "2026-05-26T15:00:00.000Z",
+    "body": "Tack för senast! Hör av dig om det är något mer."
+  },
+  {
+    "id": "m-2",
+    "conversationId": "c-1",
+    "from": "Anna Lindqvist",
+    "timestamp": "2026-05-26T15:29:00.000Z",
+    "body": "Vad bra! Då planerar vi det så."
+  },
+  {
+    "id": "m-3",
+    "conversationId": "c-1",
+    "from": "Karin Bergström (v.h. Elias)",
+    "timestamp": "2026-05-26T16:08:00.000Z",
+    "body": "Hej, jag har en fråga om uppgiften."
+  },
+  {
+    "id": "m-4",
+    "conversationId": "c-1",
+    "from": "Anna Lindqvist",
+    "timestamp": "2026-05-26T16:12:00.000Z",
+    "body": "Vad bra! Då planerar vi det så."
+  },
+  {
+    "id": "m-5",
+    "conversationId": "c-1",
+    "from": "Karin Bergström (v.h. Elias)",
+    "timestamp": "2026-05-26T17:36:00.000Z",
+    "body": "Det låter bra. Vi tar det på onsdag."
+  },
+  {
+    "id": "m-6",
+    "conversationId": "c-1",
+    "from": "Anna Lindqvist",
+    "timestamp": "2026-05-26T20:40:00.000Z",
+    "body": "Tack för information! Vi ses imorgon."
+  },
+  {
+    "id": "m-7",
+    "conversationId": "c-2",
+    "from": "Johan Sundberg",
+    "timestamp": "2026-05-26T09:00:00.000Z",
+    "body": "Vad bra! Då planerar vi det så."
+  },
+  {
+    "id": "m-8",
+    "conversationId": "c-2",
+    "from": "Anna Lindqvist",
+    "timestamp": "2026-05-26T10:01:00.000Z",
+    "body": "Tack för senast! Hör av dig om det är något mer."
+  },
+  {
+    "id": "m-9",
+    "conversationId": "c-2",
+    "from": "Johan Sundberg",
+    "timestamp": "2026-05-26T09:36:00.000Z",
+    "body": "Det låter bra. Vi tar det på onsdag."
+  },
+  {
+    "id": "m-10",
+    "conversationId": "c-2",
+    "from": "Anna Lindqvist",
+    "timestamp": "2026-05-26T11:51:00.000Z",
+    "body": "Vad bra! Då planerar vi det så."
+  },
+  {
+    "id": "m-11",
+    "conversationId": "c-2",
+    "from": "Johan Sundberg",
+    "timestamp": "2026-05-26T11:16:00.000Z",
+    "body": "Hej, jag har en fråga om uppgiften."
+  },
+  {
+    "id": "m-12",
+    "conversationId": "c-2",
+    "from": "Anna Lindqvist",
+    "timestamp": "2026-05-26T12:40:00.000Z",
+    "body": "Bra, jag förbereder underlaget."
+  },
+  {
+    "id": "m-13",
+    "conversationId": "c-3",
+    "from": "Sofia Wallin (v.h. Linus)",
+    "timestamp": "2026-05-26T12:00:00.000Z",
+    "body": "Här är dokumentet du efterfrågade."
+  },
+  {
+    "id": "m-14",
+    "conversationId": "c-3",
+    "from": "Anna Lindqvist",
+    "timestamp": "2026-05-26T12:36:00.000Z",
+    "body": "Det låter bra. Vi tar det på onsdag."
+  },
+  {
+    "id": "m-15",
+    "conversationId": "c-3",
+    "from": "Sofia Wallin (v.h. Linus)",
+    "timestamp": "2026-05-26T14:10:00.000Z",
+    "body": "Det låter bra. Vi tar det på onsdag."
+  },
+  {
+    "id": "m-16",
+    "conversationId": "c-3",
+    "from": "Anna Lindqvist",
+    "timestamp": "2026-05-26T14:54:00.000Z",
+    "body": "Jag har pratat med klassen och de är taggade."
+  },
+  {
+    "id": "m-17",
+    "conversationId": "c-3",
+    "from": "Sofia Wallin (v.h. Linus)",
+    "timestamp": "2026-05-26T12:56:00.000Z",
+    "body": "Vad bra att höra. Jag pratar med honom hemma."
+  },
+  {
+    "id": "m-18",
+    "conversationId": "c-4",
+    "from": "Margareta Olsson",
+    "timestamp": "2026-05-26T13:00:00.000Z",
+    "body": "Hej, jag har en fråga om uppgiften."
+  },
+  {
+    "id": "m-19",
+    "conversationId": "c-4",
+    "from": "Anna Lindqvist",
+    "timestamp": "2026-05-26T13:58:00.000Z",
+    "body": "Tack för senast! Hör av dig om det är något mer."
+  },
+  {
+    "id": "m-20",
+    "conversationId": "c-4",
+    "from": "Margareta Olsson",
+    "timestamp": "2026-05-26T14:30:00.000Z",
+    "body": "Vi tar det på mötet på fredag."
+  },
+  {
+    "id": "m-21",
+    "conversationId": "c-5",
+    "from": "Klass 4B (gruppmeddelande)",
+    "timestamp": "2026-05-26T10:00:00.000Z",
+    "body": "Jag har pratat med klassen och de är taggade."
+  },
+  {
+    "id": "m-22",
+    "conversationId": "c-5",
+    "from": "Anna Lindqvist",
+    "timestamp": "2026-05-26T10:44:00.000Z",
+    "body": "Vad bra! Då planerar vi det så."
+  },
+  {
+    "id": "m-23",
+    "conversationId": "c-5",
+    "from": "Klass 4B (gruppmeddelande)",
+    "timestamp": "2026-05-26T11:40:00.000Z",
+    "body": "Här är dokumentet du efterfrågade."
+  },
+  {
+    "id": "m-24",
+    "conversationId": "c-5",
+    "from": "Anna Lindqvist",
+    "timestamp": "2026-05-26T13:15:00.000Z",
+    "body": "Här är dokumentet du efterfrågade."
+  },
+  {
+    "id": "m-25",
+    "conversationId": "c-5",
+    "from": "Klass 4B (gruppmeddelande)",
+    "timestamp": "2026-05-26T12:24:00.000Z",
+    "body": "Det låter bra. Vi tar det på onsdag."
+  },
+  {
+    "id": "m-26",
+    "conversationId": "c-5",
+    "from": "Anna Lindqvist",
+    "timestamp": "2026-05-26T11:35:00.000Z",
+    "body": "Glöm inte att lämna in på torsdag!"
+  },
+  {
+    "id": "m-27",
+    "conversationId": "c-6",
+    "from": "Aisha El-Sayed (v.h. Yusuf)",
+    "timestamp": "2026-05-26T10:00:00.000Z",
+    "body": "Här är dokumentet du efterfrågade."
+  },
+  {
+    "id": "m-28",
+    "conversationId": "c-6",
+    "from": "Anna Lindqvist",
+    "timestamp": "2026-05-26T10:48:00.000Z",
+    "body": "Här är dokumentet du efterfrågade."
+  },
+  {
+    "id": "m-29",
+    "conversationId": "c-6",
+    "from": "Aisha El-Sayed (v.h. Yusuf)",
+    "timestamp": "2026-05-26T11:12:00.000Z",
+    "body": "Jag har pratat med klassen och de är taggade."
+  },
+  {
+    "id": "m-30",
+    "conversationId": "c-6",
+    "from": "Anna Lindqvist",
+    "timestamp": "2026-05-26T10:54:00.000Z",
+    "body": "Tack för senast! Hör av dig om det är något mer."
+  },
+  {
+    "id": "m-31",
+    "conversationId": "c-6",
+    "from": "Aisha El-Sayed (v.h. Yusuf)",
+    "timestamp": "2026-05-26T12:24:00.000Z",
+    "body": "Vad bra! Då planerar vi det så."
+  },
+  {
+    "id": "m-32",
+    "conversationId": "c-6",
+    "from": "Anna Lindqvist",
+    "timestamp": "2026-05-26T14:15:00.000Z",
+    "body": "Tisdag 14:00 fungerar utmärkt."
+  },
+  {
+    "id": "m-33",
+    "conversationId": "c-7",
+    "from": "Fatima Ahmed",
+    "timestamp": "2026-05-26T09:00:00.000Z",
+    "body": "Jag har pratat med klassen och de är taggade."
+  },
+  {
+    "id": "m-34",
+    "conversationId": "c-7",
+    "from": "Anna Lindqvist",
+    "timestamp": "2026-05-26T09:12:00.000Z",
+    "body": "Tack för senast! Hör av dig om det är något mer."
+  },
+  {
+    "id": "m-35",
+    "conversationId": "c-7",
+    "from": "Fatima Ahmed",
+    "timestamp": "2026-05-26T10:02:00.000Z",
+    "body": "Här är dokumentet du efterfrågade."
+  },
+  {
+    "id": "m-36",
+    "conversationId": "c-7",
+    "from": "Anna Lindqvist",
+    "timestamp": "2026-05-26T10:33:00.000Z",
+    "body": "Tack för senast! Hör av dig om det är något mer."
+  },
+  {
+    "id": "m-37",
+    "conversationId": "c-7",
+    "from": "Fatima Ahmed",
+    "timestamp": "2026-05-26T12:56:00.000Z",
+    "body": "Bra idé, vi planerar tillsammans."
+  },
+  {
+    "id": "m-38",
+    "conversationId": "c-8",
+    "from": "Anna Lindqvist (lärare)",
+    "timestamp": "2026-05-26T13:00:00.000Z",
+    "body": "Hej! Tack för senast."
+  },
+  {
+    "id": "m-39",
+    "conversationId": "c-8",
+    "from": "Elias Bergström",
+    "timestamp": "2026-05-26T13:26:00.000Z",
+    "body": "Det är bra, jag har koll på det."
+  },
+  {
+    "id": "m-40",
+    "conversationId": "c-8",
+    "from": "Anna Lindqvist (lärare)",
+    "timestamp": "2026-05-26T14:16:00.000Z",
+    "body": "Inlämningen är godkänd. Bra jobbat!"
+  },
+  {
+    "id": "m-41",
+    "conversationId": "c-9",
+    "from": "Fatima Ahmed (mentor)",
+    "timestamp": "2026-05-26T12:00:00.000Z",
+    "body": "Hej! Tack för senast."
+  },
+  {
+    "id": "m-42",
+    "conversationId": "c-9",
+    "from": "Elias Bergström",
+    "timestamp": "2026-05-26T12:18:00.000Z",
+    "body": "Det är bra, jag har koll på det."
+  },
+  {
+    "id": "m-43",
+    "conversationId": "c-9",
+    "from": "Fatima Ahmed (mentor)",
+    "timestamp": "2026-05-26T12:30:00.000Z",
+    "body": "Boka en tid via vårdnadshavare-portalen."
+  },
+  {
+    "id": "m-44",
+    "conversationId": "c-10",
+    "from": "Klass 7A",
+    "timestamp": "2026-05-26T12:00:00.000Z",
+    "body": "OK, jag ska kolla på det."
+  },
+  {
+    "id": "m-45",
+    "conversationId": "c-10",
+    "from": "Elias Bergström",
+    "timestamp": "2026-05-26T12:37:00.000Z",
+    "body": "Vi möts vid stationen 08:30."
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "c-1",
+    "with": "Karin Bergström (v.h. Elias)",
+    "topic": "Sjukanmälan",
+    "role": "teacher",
+    "lastPreview": "Tack för information! Vi ses imorgon.",
+    "unread": 0
+  },
+  {
+    "id": "c-2",
+    "with": "Johan Sundberg",
+    "topic": "Klasskonferens 4B",
+    "role": "teacher",
+    "lastPreview": "Bra, jag förbereder underlaget.",
+    "unread": 0
+  },
+  {
+    "id": "c-3",
+    "with": "Sofia Wallin (v.h. Linus)",
+    "topic": "Linus utveckling i matematik",
+    "role": "teacher",
+    "lastPreview": "Vad bra att höra. Jag pratar med honom hemma.",
+    "unread": 0
+  },
+  {
+    "id": "c-4",
+    "with": "Margareta Olsson",
+    "topic": "Resursfördelning HT26",
+    "role": "teacher",
+    "lastPreview": "Vi tar det på mötet på fredag.",
+    "unread": 0
+  },
+  {
+    "id": "c-5",
+    "with": "Klass 4B (gruppmeddelande)",
+    "topic": "Påminnelse om geometri-uppdraget",
+    "role": "teacher",
+    "lastPreview": "Glöm inte att lämna in på torsdag!",
+    "unread": 1
+  },
+  {
+    "id": "c-6",
+    "with": "Aisha El-Sayed (v.h. Yusuf)",
+    "topic": "Anmälan utvecklingssamtal",
+    "role": "teacher",
+    "lastPreview": "Tisdag 14:00 fungerar utmärkt.",
+    "unread": 1
+  },
+  {
+    "id": "c-7",
+    "with": "Fatima Ahmed",
+    "topic": "Samverkan SO/svenska",
+    "role": "teacher",
+    "lastPreview": "Bra idé, vi planerar tillsammans.",
+    "unread": 1
+  },
+  {
+    "id": "c-8",
+    "with": "Anna Lindqvist (lärare)",
+    "topic": "Geometri-uppdraget",
+    "role": "student",
+    "lastPreview": "Inlämningen är godkänd. Bra jobbat!",
+    "unread": 0
+  },
+  {
+    "id": "c-9",
+    "with": "Fatima Ahmed (mentor)",
+    "topic": "Utvecklingssamtal",
+    "role": "student",
+    "lastPreview": "Boka en tid via vårdnadshavare-portalen.",
+    "unread": 1
+  },
+  {
+    "id": "c-10",
+    "with": "Klass 7A",
+    "topic": "Klassresa till Stockholm",
+    "role": "student",
+    "lastPreview": "Vi möts vid stationen 08:30.",
+    "unread": 0
+  }
+]

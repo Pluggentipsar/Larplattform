@@ -1,0 +1,98 @@
+[
+  {
+    "id": "4A",
+    "name": "4A",
+    "grade": 4,
+    "mentorId": "t-johan",
+    "room": "Sal 10",
+    "studentCount": 27
+  },
+  {
+    "id": "4B",
+    "name": "4B",
+    "grade": 4,
+    "mentorId": "t-anna",
+    "room": "Sal 11",
+    "studentCount": 25
+  },
+  {
+    "id": "5A",
+    "name": "5A",
+    "grade": 5,
+    "mentorId": "t-noor",
+    "room": "Sal 12",
+    "studentCount": 26
+  },
+  {
+    "id": "5B",
+    "name": "5B",
+    "grade": 5,
+    "mentorId": null,
+    "room": "Sal 13",
+    "studentCount": 26
+  },
+  {
+    "id": "6A",
+    "name": "6A",
+    "grade": 6,
+    "mentorId": "t-elin",
+    "room": "Sal 14",
+    "studentCount": 27
+  },
+  {
+    "id": "6B",
+    "name": "6B",
+    "grade": 6,
+    "mentorId": "t-aram",
+    "room": "Sal 15",
+    "studentCount": 26
+  },
+  {
+    "id": "7A",
+    "name": "7A",
+    "grade": 7,
+    "mentorId": "t-fatima",
+    "room": "Sal 16",
+    "studentCount": 25
+  },
+  {
+    "id": "7B",
+    "name": "7B",
+    "grade": 7,
+    "mentorId": "t-linnea",
+    "room": "Sal 17",
+    "studentCount": 21
+  },
+  {
+    "id": "8A",
+    "name": "8A",
+    "grade": 8,
+    "mentorId": "t-karin",
+    "room": "Sal 18",
+    "studentCount": 24
+  },
+  {
+    "id": "8B",
+    "name": "8B",
+    "grade": 8,
+    "mentorId": null,
+    "room": "Sal 19",
+    "studentCount": 25
+  },
+  {
+    "id": "9A",
+    "name": "9A",
+    "grade": 9,
+    "mentorId": "t-marcus",
+    "room": "Sal 20",
+    "studentCount": 20
+  },
+  {
+    "id": "9B",
+    "name": "9B",
+    "grade": 9,
+    "mentorId": null,
+    "room": "Sal 21",
+    "studentCount": 21
+  }
+]

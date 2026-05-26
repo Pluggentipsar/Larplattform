@@ -1,0 +1,5512 @@
+[
+  {
+    "id": "s-4A-1",
+    "name": "Sigrid Yilmaz",
+    "classId": "4A",
+    "birthDate": "2016-07-21",
+    "avatar": "SY",
+    "guardians": [
+      {
+        "name": "Edvin Yilmaz",
+        "phone": "070-739 38 76",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Hilda Holm",
+        "phone": "070-264 22 68",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4A-2",
+    "name": "Linnea Sundberg",
+    "classId": "4A",
+    "birthDate": "2016-04-14",
+    "avatar": "LS",
+    "guardians": [
+      {
+        "name": "Oscar Patel",
+        "phone": "070-489 76 20",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Noor Eriksson",
+        "phone": "070-889 26 40",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4A-3",
+    "name": "Iris Andersson",
+    "classId": "4A",
+    "birthDate": "2016-12-06",
+    "avatar": "IA",
+    "guardians": [
+      {
+        "name": "Selma El-Sayed",
+        "phone": "070-165 15 47",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Agnes Bergström",
+        "phone": "070-540 23 94",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4A-4",
+    "name": "Selma Sjöberg",
+    "classId": "4A",
+    "birthDate": "2016-07-23",
+    "avatar": "SS",
+    "guardians": [
+      {
+        "name": "Hilda Sundberg",
+        "phone": "070-665 37 66",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Maja Wallin",
+        "phone": "070-115 13 51",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4A-5",
+    "name": "Anton Lindgren",
+    "classId": "4A",
+    "birthDate": "2016-01-09",
+    "avatar": "AL",
+    "guardians": [
+      {
+        "name": "Ester Eriksson",
+        "phone": "070-191 52 78",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Aram Sjöberg",
+        "phone": "070-516 85 90",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4A-6",
+    "name": "Adrian Persson",
+    "classId": "4A",
+    "birthDate": "2016-06-22",
+    "avatar": "AP",
+    "guardians": [
+      {
+        "name": "Elias Petersson",
+        "phone": "070-541 59 82",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4A-7",
+    "name": "Ester Sundberg",
+    "classId": "4A",
+    "birthDate": "2016-10-16",
+    "avatar": "ES",
+    "guardians": [
+      {
+        "name": "Sigrid Sjöberg",
+        "phone": "070-833 20 81",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Sara Bergström",
+        "phone": "070-817 59 79",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4A-8",
+    "name": "Folke Svensson",
+    "classId": "4A",
+    "birthDate": "2016-02-06",
+    "avatar": "FS",
+    "guardians": [
+      {
+        "name": "Folke Patel",
+        "phone": "070-159 44 43",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Loke Berg",
+        "phone": "070-117 51 68",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4A-9",
+    "name": "Vera Nilsson",
+    "classId": "4A",
+    "birthDate": "2016-04-21",
+    "avatar": "VN",
+    "guardians": [
+      {
+        "name": "Stella Petersson",
+        "phone": "070-309 61 87",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Astrid Olsson",
+        "phone": "070-243 35 50",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4A-10",
+    "name": "Felix Petersson",
+    "classId": "4A",
+    "birthDate": "2016-05-06",
+    "avatar": "FP",
+    "guardians": [
+      {
+        "name": "Ida Petersson",
+        "phone": "070-385 71 34",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Iris Hellström",
+        "phone": "070-293 13 24",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4A-11",
+    "name": "Selma Sundberg",
+    "classId": "4A",
+    "birthDate": "2016-06-17",
+    "avatar": "SS",
+    "guardians": [
+      {
+        "name": "Vidar Patel",
+        "phone": "070-385 73 63",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Mohammed Petersson",
+        "phone": "070-269 72 81",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4A-12",
+    "name": "Sofia Lund",
+    "classId": "4A",
+    "birthDate": "2016-05-26",
+    "avatar": "SL",
+    "guardians": [
+      {
+        "name": "Alvar Hellström",
+        "phone": "070-311 68 85",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Mohammed Lindgren",
+        "phone": "070-169 34 40",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4A-13",
+    "name": "Nora Lindqvist",
+    "classId": "4A",
+    "birthDate": "2016-03-04",
+    "avatar": "NL",
+    "guardians": [
+      {
+        "name": "Melker Svensson",
+        "phone": "070-161 55 99",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Hampus Andersson",
+        "phone": "070-895 79 82",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4A-14",
+    "name": "Iris Yilmaz",
+    "classId": "4A",
+    "birthDate": "2016-01-08",
+    "avatar": "IY",
+    "guardians": [
+      {
+        "name": "Astrid Andersson",
+        "phone": "070-837 35 15",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Adrian Lund",
+        "phone": "070-645 26 26",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4A-15",
+    "name": "Tilde Johansson",
+    "classId": "4A",
+    "birthDate": "2016-09-09",
+    "avatar": "TJ",
+    "guardians": [
+      {
+        "name": "Vidar Hellström",
+        "phone": "070-537 97 15",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4A-16",
+    "name": "Melker Holm",
+    "classId": "4A",
+    "birthDate": "2016-03-15",
+    "avatar": "MH",
+    "guardians": [
+      {
+        "name": "Linnea Olsson",
+        "phone": "070-396 34 70",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Anton Karlsson",
+        "phone": "070-163 61 96",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4A-17",
+    "name": "Lucas Khan",
+    "classId": "4A",
+    "birthDate": "2016-10-22",
+    "avatar": "LK",
+    "guardians": [
+      {
+        "name": "Noor Bergström",
+        "phone": "070-871 24 27",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Theo Wallin",
+        "phone": "070-613 19 81",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4A-18",
+    "name": "Maja Lindqvist",
+    "classId": "4A",
+    "birthDate": "2016-04-26",
+    "avatar": "ML",
+    "guardians": [
+      {
+        "name": "Edvin Lindqvist",
+        "phone": "070-372 96 66",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Wilma Berg",
+        "phone": "070-989 58 57",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4A-19",
+    "name": "Edvin Johansson",
+    "classId": "4A",
+    "birthDate": "2016-08-01",
+    "avatar": "EJ",
+    "guardians": [
+      {
+        "name": "Olivia Bergström",
+        "phone": "070-697 70 98",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Arvid Karlsson",
+        "phone": "070-389 90 27",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4A-20",
+    "name": "Hugo Ahmed",
+    "classId": "4A",
+    "birthDate": "2016-12-28",
+    "avatar": "HA",
+    "guardians": [
+      {
+        "name": "Melker Larsson",
+        "phone": "070-948 38 32",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Ester Persson",
+        "phone": "070-614 25 78",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4A-21",
+    "name": "Noor Karlsson",
+    "classId": "4A",
+    "birthDate": "2016-03-26",
+    "avatar": "NK",
+    "guardians": [
+      {
+        "name": "Lykke Andersson",
+        "phone": "070-223 87 49",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Theo Bergström",
+        "phone": "070-765 42 32",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4A-22",
+    "name": "Nora Wallin",
+    "classId": "4A",
+    "birthDate": "2016-04-21",
+    "avatar": "NW",
+    "guardians": [
+      {
+        "name": "Viggo Khan",
+        "phone": "070-324 39 58",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Tilde Bergström",
+        "phone": "070-840 52 69",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4A-23",
+    "name": "Melker Petersson",
+    "classId": "4A",
+    "birthDate": "2016-05-14",
+    "avatar": "MP",
+    "guardians": [
+      {
+        "name": "Vera Svensson",
+        "phone": "070-349 74 59",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4A-24",
+    "name": "Saga Persson",
+    "classId": "4A",
+    "birthDate": "2016-10-14",
+    "avatar": "SP",
+    "guardians": [
+      {
+        "name": "Anna Andersson",
+        "phone": "070-424 23 86",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Klara Berg",
+        "phone": "070-300 11 54",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4A-25",
+    "name": "Lucas Nilsson",
+    "classId": "4A",
+    "birthDate": "2016-09-13",
+    "avatar": "LN",
+    "guardians": [
+      {
+        "name": "Anna Eriksson",
+        "phone": "070-325 75 46",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4A-26",
+    "name": "Hilda Persson",
+    "classId": "4A",
+    "birthDate": "2016-02-07",
+    "avatar": "HP",
+    "guardians": [
+      {
+        "name": "Loke Holm",
+        "phone": "070-617 36 44",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Sigrid Larsson",
+        "phone": "070-150 30 87",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4A-27",
+    "name": "Elin Khan",
+    "classId": "4A",
+    "birthDate": "2016-11-11",
+    "avatar": "EK",
+    "guardians": [
+      {
+        "name": "Linus Hellström",
+        "phone": "070-392 15 51",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4B-1",
+    "name": "Saga Yilmaz",
+    "classId": "4B",
+    "birthDate": "2016-08-07",
+    "avatar": "SY",
+    "guardians": [
+      {
+        "name": "Charlie Sjöberg",
+        "phone": "070-479 81 19",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Adrian Lund",
+        "phone": "070-778 50 66",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4B-2",
+    "name": "Astrid Lindqvist",
+    "classId": "4B",
+    "birthDate": "2016-12-16",
+    "avatar": "AL",
+    "guardians": [
+      {
+        "name": "Liam Eriksson",
+        "phone": "070-450 46 96",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Folke Hellström",
+        "phone": "070-424 42 49",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4B-3",
+    "name": "Melker Lund",
+    "classId": "4B",
+    "birthDate": "2016-03-22",
+    "avatar": "ML",
+    "guardians": [
+      {
+        "name": "Iris Khan",
+        "phone": "070-347 92 74",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Elias Johansson",
+        "phone": "070-895 26 26",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4B-4",
+    "name": "Alva Sundberg",
+    "classId": "4B",
+    "birthDate": "2016-05-25",
+    "avatar": "AS",
+    "guardians": [
+      {
+        "name": "Selma Nilsson",
+        "phone": "070-168 41 46",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Aram Wallin",
+        "phone": "070-392 93 85",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4B-5",
+    "name": "Anton Petersson",
+    "classId": "4B",
+    "birthDate": "2016-06-27",
+    "avatar": "AP",
+    "guardians": [
+      {
+        "name": "Vidar Wallin",
+        "phone": "070-814 73 10",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Ebba Petersson",
+        "phone": "070-713 62 46",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4B-6",
+    "name": "Olivia Nilsson",
+    "classId": "4B",
+    "birthDate": "2016-06-26",
+    "avatar": "ON",
+    "guardians": [
+      {
+        "name": "Hugo Yilmaz",
+        "phone": "070-486 97 56",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Olivia Johansson",
+        "phone": "070-959 24 90",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4B-7",
+    "name": "Hampus Bergström",
+    "classId": "4B",
+    "birthDate": "2016-05-22",
+    "avatar": "HB",
+    "guardians": [
+      {
+        "name": "Melker Lund",
+        "phone": "070-982 24 95",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Algot Olsson",
+        "phone": "070-231 68 36",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4B-8",
+    "name": "Edvin Wallin",
+    "classId": "4B",
+    "birthDate": "2016-03-17",
+    "avatar": "EW",
+    "guardians": [
+      {
+        "name": "Alvar Karlsson",
+        "phone": "070-503 33 36",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Sigrid Svensson",
+        "phone": "070-327 15 65",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4B-9",
+    "name": "Sofia Hellström",
+    "classId": "4B",
+    "birthDate": "2016-12-09",
+    "avatar": "SH",
+    "guardians": [
+      {
+        "name": "Saga Karlsson",
+        "phone": "070-850 35 60",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Loke Svensson",
+        "phone": "070-348 44 86",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4B-10",
+    "name": "Stella Sjöberg",
+    "classId": "4B",
+    "birthDate": "2016-08-26",
+    "avatar": "SS",
+    "guardians": [
+      {
+        "name": "Tilde Johansson",
+        "phone": "070-221 29 76",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Nora Olsson",
+        "phone": "070-295 66 10",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4B-11",
+    "name": "Mira Lindqvist",
+    "classId": "4B",
+    "birthDate": "2016-03-13",
+    "avatar": "ML",
+    "guardians": [
+      {
+        "name": "Theo Lindgren",
+        "phone": "070-417 16 85",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Aisha Karlsson",
+        "phone": "070-166 80 16",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4B-12",
+    "name": "Noor Larsson",
+    "classId": "4B",
+    "birthDate": "2016-09-26",
+    "avatar": "NL",
+    "guardians": [
+      {
+        "name": "Ester Khan",
+        "phone": "070-538 85 86",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Hugo Petersson",
+        "phone": "070-862 87 15",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4B-13",
+    "name": "Karim Lindgren",
+    "classId": "4B",
+    "birthDate": "2016-02-09",
+    "avatar": "KL",
+    "guardians": [
+      {
+        "name": "Loke Bergström",
+        "phone": "070-585 57 80",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Edvin Wallin",
+        "phone": "070-584 86 96",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4B-14",
+    "name": "Yusuf Hellström",
+    "classId": "4B",
+    "birthDate": "2016-05-17",
+    "avatar": "YH",
+    "guardians": [
+      {
+        "name": "Sofia Andersson",
+        "phone": "070-556 21 66",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Theo Karlsson",
+        "phone": "070-230 78 80",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4B-15",
+    "name": "Linnea Nilsson",
+    "classId": "4B",
+    "birthDate": "2016-08-23",
+    "avatar": "LN",
+    "guardians": [
+      {
+        "name": "Liam Sjöberg",
+        "phone": "070-452 68 45",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Folke Hellström",
+        "phone": "070-701 62 56",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4B-16",
+    "name": "Arvid Ahmed",
+    "classId": "4B",
+    "birthDate": "2016-10-27",
+    "avatar": "AA",
+    "guardians": [
+      {
+        "name": "Theo Lund",
+        "phone": "070-274 17 16",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Hilda Andersson",
+        "phone": "070-198 38 25",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4B-17",
+    "name": "Sara Andersson",
+    "classId": "4B",
+    "birthDate": "2016-11-28",
+    "avatar": "SA",
+    "guardians": [
+      {
+        "name": "Adrian Svensson",
+        "phone": "070-920 49 70",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Stella Svensson",
+        "phone": "070-519 98 76",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4B-18",
+    "name": "Elias Persson",
+    "classId": "4B",
+    "birthDate": "2016-11-27",
+    "avatar": "EP",
+    "guardians": [
+      {
+        "name": "Erik Ahmed",
+        "phone": "070-591 73 26",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Aram Hellström",
+        "phone": "070-765 59 30",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4B-19",
+    "name": "Elin Sjöberg",
+    "classId": "4B",
+    "birthDate": "2016-10-24",
+    "avatar": "ES",
+    "guardians": [
+      {
+        "name": "Viggo Petersson",
+        "phone": "070-188 90 65",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Omar Patel",
+        "phone": "070-936 14 66",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4B-20",
+    "name": "Sigrid El-Sayed",
+    "classId": "4B",
+    "birthDate": "2016-08-18",
+    "avatar": "SE",
+    "guardians": [
+      {
+        "name": "Felix Lindgren",
+        "phone": "070-609 99 97",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Sara Petersson",
+        "phone": "070-133 50 95",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-4B-21",
+    "name": "Vidar Patel",
+    "classId": "4B",
+    "birthDate": "2016-05-10",
+    "avatar": "VP",
+    "guardians": [
+      {
+        "name": "Hugo Lindgren",
+        "phone": "070-955 11 30",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Aram Petersson",
+        "phone": "070-154 80 27",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4B-22",
+    "name": "Omar Khan",
+    "classId": "4B",
+    "birthDate": "2016-01-28",
+    "avatar": "OK",
+    "guardians": [
+      {
+        "name": "Alva Holm",
+        "phone": "070-327 95 47",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Vidar Patel",
+        "phone": "070-100 11 40",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4B-23",
+    "name": "Folke Hellström",
+    "classId": "4B",
+    "birthDate": "2016-08-15",
+    "avatar": "FH",
+    "guardians": [
+      {
+        "name": "Astrid Yilmaz",
+        "phone": "070-523 82 55",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Anna Hellström",
+        "phone": "070-872 25 47",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4B-24",
+    "name": "Otto Lindqvist",
+    "classId": "4B",
+    "birthDate": "2016-02-28",
+    "avatar": "OL",
+    "guardians": [
+      {
+        "name": "Omar Sjöberg",
+        "phone": "070-644 61 57",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Ebba Svensson",
+        "phone": "070-668 32 45",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-4B-25",
+    "name": "Otto Nilsson",
+    "classId": "4B",
+    "birthDate": "2016-07-11",
+    "avatar": "ON",
+    "guardians": [
+      {
+        "name": "Tilde Larsson",
+        "phone": "070-691 32 51",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Anton Andersson",
+        "phone": "070-389 31 37",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5A-1",
+    "name": "Tilde Berg",
+    "classId": "5A",
+    "birthDate": "2015-08-23",
+    "avatar": "TB",
+    "guardians": [
+      {
+        "name": "Olivia Ahmed",
+        "phone": "070-872 37 21",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5A-2",
+    "name": "Ester Lindgren",
+    "classId": "5A",
+    "birthDate": "2015-02-04",
+    "avatar": "EL",
+    "guardians": [
+      {
+        "name": "Hampus Karlsson",
+        "phone": "070-891 64 39",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Mohammed Wallin",
+        "phone": "070-439 16 17",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5A-3",
+    "name": "Elias Sundberg",
+    "classId": "5A",
+    "birthDate": "2015-12-25",
+    "avatar": "ES",
+    "guardians": [
+      {
+        "name": "Albin Olsson",
+        "phone": "070-109 37 60",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5A-4",
+    "name": "Viggo Persson",
+    "classId": "5A",
+    "birthDate": "2015-10-21",
+    "avatar": "VP",
+    "guardians": [
+      {
+        "name": "Sara Holm",
+        "phone": "070-745 56 60",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Maja Svensson",
+        "phone": "070-151 94 73",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5A-5",
+    "name": "Liam Andersson",
+    "classId": "5A",
+    "birthDate": "2015-02-10",
+    "avatar": "LA",
+    "guardians": [
+      {
+        "name": "Olivia Olsson",
+        "phone": "070-437 17 98",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Omar Svensson",
+        "phone": "070-118 52 79",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5A-6",
+    "name": "Aisha El-Sayed",
+    "classId": "5A",
+    "birthDate": "2015-06-25",
+    "avatar": "AE",
+    "guardians": [
+      {
+        "name": "Wilma Sjöberg",
+        "phone": "070-954 61 39",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Nora Olsson",
+        "phone": "070-910 94 77",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5A-7",
+    "name": "Alva Larsson",
+    "classId": "5A",
+    "birthDate": "2015-08-09",
+    "avatar": "AL",
+    "guardians": [
+      {
+        "name": "Vidar Khan",
+        "phone": "070-496 97 62",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5A-8",
+    "name": "Loke Karlsson",
+    "classId": "5A",
+    "birthDate": "2015-09-09",
+    "avatar": "LK",
+    "guardians": [
+      {
+        "name": "Albin Khan",
+        "phone": "070-750 67 64",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Yusuf Petersson",
+        "phone": "070-864 36 78",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5A-9",
+    "name": "Melker Petersson",
+    "classId": "5A",
+    "birthDate": "2015-05-17",
+    "avatar": "MP",
+    "guardians": [
+      {
+        "name": "Albin Johansson",
+        "phone": "070-767 91 14",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Klara Berg",
+        "phone": "070-256 57 86",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5A-10",
+    "name": "Agnes Wallin",
+    "classId": "5A",
+    "birthDate": "2015-01-23",
+    "avatar": "AW",
+    "guardians": [
+      {
+        "name": "Tilde Bergström",
+        "phone": "070-709 17 48",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5A-11",
+    "name": "Stella Yilmaz",
+    "classId": "5A",
+    "birthDate": "2015-05-20",
+    "avatar": "SY",
+    "guardians": [
+      {
+        "name": "Ida Karlsson",
+        "phone": "070-629 94 86",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Alvar Hellström",
+        "phone": "070-576 26 74",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5A-12",
+    "name": "Wilma El-Sayed",
+    "classId": "5A",
+    "birthDate": "2015-07-22",
+    "avatar": "WE",
+    "guardians": [
+      {
+        "name": "Ester Hellström",
+        "phone": "070-146 98 47",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Mohammed Patel",
+        "phone": "070-368 27 92",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5A-13",
+    "name": "Loke Lindqvist",
+    "classId": "5A",
+    "birthDate": "2015-08-21",
+    "avatar": "LL",
+    "guardians": [
+      {
+        "name": "Iris Lund",
+        "phone": "070-488 94 90",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Wilma Yilmaz",
+        "phone": "070-985 21 13",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5A-14",
+    "name": "Sara Karlsson",
+    "classId": "5A",
+    "birthDate": "2015-08-19",
+    "avatar": "SK",
+    "guardians": [
+      {
+        "name": "Sigrid Persson",
+        "phone": "070-755 83 36",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Ebba Patel",
+        "phone": "070-627 97 16",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5A-15",
+    "name": "Elias Khan",
+    "classId": "5A",
+    "birthDate": "2015-07-13",
+    "avatar": "EK",
+    "guardians": [
+      {
+        "name": "Noor Hellström",
+        "phone": "070-947 64 64",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5A-16",
+    "name": "Saga Ahmed",
+    "classId": "5A",
+    "birthDate": "2015-02-21",
+    "avatar": "SA",
+    "guardians": [
+      {
+        "name": "Ester Larsson",
+        "phone": "070-434 27 69",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5A-17",
+    "name": "Charlie Patel",
+    "classId": "5A",
+    "birthDate": "2015-01-09",
+    "avatar": "CP",
+    "guardians": [
+      {
+        "name": "Folke Lindqvist",
+        "phone": "070-587 47 91",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Erik El-Sayed",
+        "phone": "070-201 86 25",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5A-18",
+    "name": "Klara Petersson",
+    "classId": "5A",
+    "birthDate": "2015-02-27",
+    "avatar": "KP",
+    "guardians": [
+      {
+        "name": "Anna Nilsson",
+        "phone": "070-904 11 72",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Yusuf Andersson",
+        "phone": "070-793 48 63",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5A-19",
+    "name": "Alva Petersson",
+    "classId": "5A",
+    "birthDate": "2015-01-14",
+    "avatar": "AP",
+    "guardians": [
+      {
+        "name": "Selma Yilmaz",
+        "phone": "070-246 58 45",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5A-20",
+    "name": "Ester Persson",
+    "classId": "5A",
+    "birthDate": "2015-05-26",
+    "avatar": "EP",
+    "guardians": [
+      {
+        "name": "Arvid Khan",
+        "phone": "070-966 94 13",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Noor Svensson",
+        "phone": "070-413 96 11",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5A-21",
+    "name": "Tilde Wallin",
+    "classId": "5A",
+    "birthDate": "2015-11-09",
+    "avatar": "TW",
+    "guardians": [
+      {
+        "name": "Erik Sjöberg",
+        "phone": "070-783 38 94",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5A-22",
+    "name": "Alvar Petersson",
+    "classId": "5A",
+    "birthDate": "2015-06-09",
+    "avatar": "AP",
+    "guardians": [
+      {
+        "name": "Olivia Ahmed",
+        "phone": "070-319 66 44",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Wilma Persson",
+        "phone": "070-525 64 77",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5A-23",
+    "name": "Alva Eriksson",
+    "classId": "5A",
+    "birthDate": "2015-06-17",
+    "avatar": "AE",
+    "guardians": [
+      {
+        "name": "Olivia Ahmed",
+        "phone": "070-612 88 52",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5A-24",
+    "name": "Sofia Lindgren",
+    "classId": "5A",
+    "birthDate": "2015-02-23",
+    "avatar": "SL",
+    "guardians": [
+      {
+        "name": "Lucas Wallin",
+        "phone": "070-465 78 43",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Albin Hellström",
+        "phone": "070-829 12 53",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5A-25",
+    "name": "Algot Sjöberg",
+    "classId": "5A",
+    "birthDate": "2015-08-27",
+    "avatar": "AS",
+    "guardians": [
+      {
+        "name": "Aisha Khan",
+        "phone": "070-332 87 69",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5A-26",
+    "name": "Alvar Lindqvist",
+    "classId": "5A",
+    "birthDate": "2015-12-03",
+    "avatar": "AL",
+    "guardians": [
+      {
+        "name": "Noah Andersson",
+        "phone": "070-202 98 72",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Theo Berg",
+        "phone": "070-124 88 88",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5B-1",
+    "name": "Theo Johansson",
+    "classId": "5B",
+    "birthDate": "2015-01-08",
+    "avatar": "TJ",
+    "guardians": [
+      {
+        "name": "Karim Wallin",
+        "phone": "070-950 26 59",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5B-2",
+    "name": "Agnes Khan",
+    "classId": "5B",
+    "birthDate": "2015-10-28",
+    "avatar": "AK",
+    "guardians": [
+      {
+        "name": "Arvid Andersson",
+        "phone": "070-984 11 12",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Albin Yilmaz",
+        "phone": "070-838 62 77",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5B-3",
+    "name": "Olivia Persson",
+    "classId": "5B",
+    "birthDate": "2015-08-01",
+    "avatar": "OP",
+    "guardians": [
+      {
+        "name": "Noor Lindgren",
+        "phone": "070-822 71 85",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Anna Andersson",
+        "phone": "070-651 90 87",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5B-4",
+    "name": "Noah Petersson",
+    "classId": "5B",
+    "birthDate": "2015-05-28",
+    "avatar": "NP",
+    "guardians": [
+      {
+        "name": "Erik Yilmaz",
+        "phone": "070-585 35 60",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Liam Nilsson",
+        "phone": "070-389 21 90",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5B-5",
+    "name": "Elin Olsson",
+    "classId": "5B",
+    "birthDate": "2015-02-24",
+    "avatar": "EO",
+    "guardians": [
+      {
+        "name": "Aisha Wallin",
+        "phone": "070-273 81 28",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Stella Eriksson",
+        "phone": "070-952 34 86",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5B-6",
+    "name": "Stella Ahmed",
+    "classId": "5B",
+    "birthDate": "2015-09-18",
+    "avatar": "SA",
+    "guardians": [
+      {
+        "name": "Tuva Eriksson",
+        "phone": "070-786 29 79",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Stella Nilsson",
+        "phone": "070-540 40 74",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5B-7",
+    "name": "Arvid Holm",
+    "classId": "5B",
+    "birthDate": "2015-03-10",
+    "avatar": "AH",
+    "guardians": [
+      {
+        "name": "Elias Patel",
+        "phone": "070-324 60 32",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5B-8",
+    "name": "Adrian Andersson",
+    "classId": "5B",
+    "birthDate": "2015-12-10",
+    "avatar": "AA",
+    "guardians": [
+      {
+        "name": "Karim Johansson",
+        "phone": "070-674 96 26",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Anton Larsson",
+        "phone": "070-687 83 67",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5B-9",
+    "name": "Charlie Petersson",
+    "classId": "5B",
+    "birthDate": "2015-04-07",
+    "avatar": "CP",
+    "guardians": [
+      {
+        "name": "Melker Eriksson",
+        "phone": "070-987 55 26",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5B-10",
+    "name": "Mohammed Ahmed",
+    "classId": "5B",
+    "birthDate": "2015-12-28",
+    "avatar": "MA",
+    "guardians": [
+      {
+        "name": "Noah Sjöberg",
+        "phone": "070-654 13 83",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Hampus Eriksson",
+        "phone": "070-325 96 19",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5B-11",
+    "name": "Aram Lund",
+    "classId": "5B",
+    "birthDate": "2015-03-03",
+    "avatar": "AL",
+    "guardians": [
+      {
+        "name": "Aram Eriksson",
+        "phone": "070-842 79 41",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5B-12",
+    "name": "Alvar Nilsson",
+    "classId": "5B",
+    "birthDate": "2015-06-10",
+    "avatar": "AN",
+    "guardians": [
+      {
+        "name": "Yusuf Larsson",
+        "phone": "070-426 18 38",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Charlie Khan",
+        "phone": "070-955 47 81",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5B-13",
+    "name": "Viggo Lund",
+    "classId": "5B",
+    "birthDate": "2015-07-18",
+    "avatar": "VL",
+    "guardians": [
+      {
+        "name": "Theo Bergström",
+        "phone": "070-489 12 44",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Noor Eriksson",
+        "phone": "070-993 98 24",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5B-14",
+    "name": "Algot Patel",
+    "classId": "5B",
+    "birthDate": "2015-07-23",
+    "avatar": "AP",
+    "guardians": [
+      {
+        "name": "Hilda Lindqvist",
+        "phone": "070-477 88 42",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Agnes Sjöberg",
+        "phone": "070-956 51 49",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5B-15",
+    "name": "Anna Sundberg",
+    "classId": "5B",
+    "birthDate": "2015-06-27",
+    "avatar": "AS",
+    "guardians": [
+      {
+        "name": "Ebba Lindqvist",
+        "phone": "070-390 66 32",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Theo Berg",
+        "phone": "070-844 87 67",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5B-16",
+    "name": "Charlie Johansson",
+    "classId": "5B",
+    "birthDate": "2015-04-28",
+    "avatar": "CJ",
+    "guardians": [
+      {
+        "name": "Anton Svensson",
+        "phone": "070-228 37 15",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Aisha Johansson",
+        "phone": "070-657 26 78",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5B-17",
+    "name": "Olivia Hellström",
+    "classId": "5B",
+    "birthDate": "2015-02-27",
+    "avatar": "OH",
+    "guardians": [
+      {
+        "name": "Tuva Eriksson",
+        "phone": "070-891 90 81",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Alvar Eriksson",
+        "phone": "070-395 47 81",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5B-18",
+    "name": "Folke Lund",
+    "classId": "5B",
+    "birthDate": "2015-10-23",
+    "avatar": "FL",
+    "guardians": [
+      {
+        "name": "Vidar Holm",
+        "phone": "070-579 46 49",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5B-19",
+    "name": "Nora Olsson",
+    "classId": "5B",
+    "birthDate": "2015-12-16",
+    "avatar": "NO",
+    "guardians": [
+      {
+        "name": "Felicia Svensson",
+        "phone": "070-429 63 53",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Alvar Hellström",
+        "phone": "070-192 85 99",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5B-20",
+    "name": "Edvin Larsson",
+    "classId": "5B",
+    "birthDate": "2015-06-18",
+    "avatar": "EL",
+    "guardians": [
+      {
+        "name": "Anna Ahmed",
+        "phone": "070-892 36 69",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Agnes Nilsson",
+        "phone": "070-630 26 52",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5B-21",
+    "name": "Alvar Karlsson",
+    "classId": "5B",
+    "birthDate": "2015-12-18",
+    "avatar": "AK",
+    "guardians": [
+      {
+        "name": "Lucas Petersson",
+        "phone": "070-380 92 77",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Wilma Ahmed",
+        "phone": "070-993 49 88",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5B-22",
+    "name": "Karim Holm",
+    "classId": "5B",
+    "birthDate": "2015-04-15",
+    "avatar": "KH",
+    "guardians": [
+      {
+        "name": "Linus Holm",
+        "phone": "070-693 50 77",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5B-23",
+    "name": "Maja Andersson",
+    "classId": "5B",
+    "birthDate": "2015-04-18",
+    "avatar": "MA",
+    "guardians": [
+      {
+        "name": "Liam Hellström",
+        "phone": "070-660 38 73",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-5B-24",
+    "name": "Aram Lindgren",
+    "classId": "5B",
+    "birthDate": "2015-12-26",
+    "avatar": "AL",
+    "guardians": [
+      {
+        "name": "Maja Svensson",
+        "phone": "070-594 73 46",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Loke Larsson",
+        "phone": "070-848 14 31",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5B-25",
+    "name": "Edvin Berg",
+    "classId": "5B",
+    "birthDate": "2015-02-08",
+    "avatar": "EB",
+    "guardians": [
+      {
+        "name": "Linnea Ahmed",
+        "phone": "070-732 74 59",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Aram Yilmaz",
+        "phone": "070-961 73 72",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-5B-26",
+    "name": "Algot Khan",
+    "classId": "5B",
+    "birthDate": "2015-03-16",
+    "avatar": "AK",
+    "guardians": [
+      {
+        "name": "Hilda Patel",
+        "phone": "070-795 67 64",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Melker Larsson",
+        "phone": "070-999 34 15",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6A-1",
+    "name": "Omar Larsson",
+    "classId": "6A",
+    "birthDate": "2014-10-27",
+    "avatar": "OL",
+    "guardians": [
+      {
+        "name": "Olivia Patel",
+        "phone": "070-538 62 83",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Alvar Lindgren",
+        "phone": "070-774 40 63",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6A-2",
+    "name": "Liam Nilsson",
+    "classId": "6A",
+    "birthDate": "2014-11-15",
+    "avatar": "LN",
+    "guardians": [
+      {
+        "name": "Viggo El-Sayed",
+        "phone": "070-322 53 51",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6A-3",
+    "name": "Lykke Petersson",
+    "classId": "6A",
+    "birthDate": "2014-02-16",
+    "avatar": "LP",
+    "guardians": [
+      {
+        "name": "Albin Lund",
+        "phone": "070-936 12 65",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6A-4",
+    "name": "Edvin Wallin",
+    "classId": "6A",
+    "birthDate": "2014-12-09",
+    "avatar": "EW",
+    "guardians": [
+      {
+        "name": "Astrid Ahmed",
+        "phone": "070-517 68 76",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6A-5",
+    "name": "Iris Yilmaz",
+    "classId": "6A",
+    "birthDate": "2014-11-13",
+    "avatar": "IY",
+    "guardians": [
+      {
+        "name": "Elin Larsson",
+        "phone": "070-564 11 53",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6A-6",
+    "name": "Vidar Svensson",
+    "classId": "6A",
+    "birthDate": "2014-09-20",
+    "avatar": "VS",
+    "guardians": [
+      {
+        "name": "Nora Sundberg",
+        "phone": "070-778 81 57",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6A-7",
+    "name": "Anton Berg",
+    "classId": "6A",
+    "birthDate": "2014-01-19",
+    "avatar": "AB",
+    "guardians": [
+      {
+        "name": "Hampus Lund",
+        "phone": "070-859 67 58",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Elias Andersson",
+        "phone": "070-587 14 88",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6A-8",
+    "name": "Algot Sundberg",
+    "classId": "6A",
+    "birthDate": "2014-06-07",
+    "avatar": "AS",
+    "guardians": [
+      {
+        "name": "Anton Wallin",
+        "phone": "070-918 55 83",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6A-9",
+    "name": "Yusuf Sjöberg",
+    "classId": "6A",
+    "birthDate": "2014-03-07",
+    "avatar": "YS",
+    "guardians": [
+      {
+        "name": "Sara Lindgren",
+        "phone": "070-816 73 46",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6A-10",
+    "name": "Adrian Lund",
+    "classId": "6A",
+    "birthDate": "2014-11-09",
+    "avatar": "AL",
+    "guardians": [
+      {
+        "name": "Elin Lund",
+        "phone": "070-880 37 35",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6A-11",
+    "name": "Anna Svensson",
+    "classId": "6A",
+    "birthDate": "2014-01-03",
+    "avatar": "AS",
+    "guardians": [
+      {
+        "name": "Sigrid Svensson",
+        "phone": "070-811 98 21",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Folke Svensson",
+        "phone": "070-464 38 43",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6A-12",
+    "name": "Mira El-Sayed",
+    "classId": "6A",
+    "birthDate": "2014-03-12",
+    "avatar": "ME",
+    "guardians": [
+      {
+        "name": "Alva Ahmed",
+        "phone": "070-645 64 24",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Alva Hellström",
+        "phone": "070-872 31 43",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6A-13",
+    "name": "Tilde Holm",
+    "classId": "6A",
+    "birthDate": "2014-04-18",
+    "avatar": "TH",
+    "guardians": [
+      {
+        "name": "Anton Petersson",
+        "phone": "070-403 22 19",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Ester Yilmaz",
+        "phone": "070-306 16 35",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6A-14",
+    "name": "Hilda Johansson",
+    "classId": "6A",
+    "birthDate": "2014-05-22",
+    "avatar": "HJ",
+    "guardians": [
+      {
+        "name": "Olivia Lund",
+        "phone": "070-987 62 96",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Karim Berg",
+        "phone": "070-565 84 20",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6A-15",
+    "name": "Linnea Karlsson",
+    "classId": "6A",
+    "birthDate": "2014-04-24",
+    "avatar": "LK",
+    "guardians": [
+      {
+        "name": "Anton Andersson",
+        "phone": "070-596 95 76",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Theo Holm",
+        "phone": "070-749 55 88",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6A-16",
+    "name": "Saga Karlsson",
+    "classId": "6A",
+    "birthDate": "2014-02-23",
+    "avatar": "SK",
+    "guardians": [
+      {
+        "name": "Ebba Lund",
+        "phone": "070-130 31 49",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Arvid Petersson",
+        "phone": "070-858 17 58",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6A-17",
+    "name": "Theo Andersson",
+    "classId": "6A",
+    "birthDate": "2014-11-20",
+    "avatar": "TA",
+    "guardians": [
+      {
+        "name": "Charlie Berg",
+        "phone": "070-489 49 14",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Felix El-Sayed",
+        "phone": "070-892 63 20",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6A-18",
+    "name": "Astrid Petersson",
+    "classId": "6A",
+    "birthDate": "2014-07-15",
+    "avatar": "AP",
+    "guardians": [
+      {
+        "name": "Liam Ahmed",
+        "phone": "070-772 59 61",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6A-19",
+    "name": "Erik Lindqvist",
+    "classId": "6A",
+    "birthDate": "2014-11-01",
+    "avatar": "EL",
+    "guardians": [
+      {
+        "name": "Algot Sjöberg",
+        "phone": "070-220 32 69",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Selma Svensson",
+        "phone": "070-981 62 11",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6A-20",
+    "name": "Aisha Karlsson",
+    "classId": "6A",
+    "birthDate": "2014-09-10",
+    "avatar": "AK",
+    "guardians": [
+      {
+        "name": "Ebba Larsson",
+        "phone": "070-679 90 14",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6A-21",
+    "name": "Felicia Lund",
+    "classId": "6A",
+    "birthDate": "2014-02-15",
+    "avatar": "FL",
+    "guardians": [
+      {
+        "name": "Tuva Khan",
+        "phone": "070-543 64 43",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Yusuf Yilmaz",
+        "phone": "070-163 50 41",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6A-22",
+    "name": "Selma Wallin",
+    "classId": "6A",
+    "birthDate": "2014-03-12",
+    "avatar": "SW",
+    "guardians": [
+      {
+        "name": "Elias Larsson",
+        "phone": "070-277 80 66",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Melker Olsson",
+        "phone": "070-471 93 62",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6A-23",
+    "name": "Saga Lund",
+    "classId": "6A",
+    "birthDate": "2014-03-06",
+    "avatar": "SL",
+    "guardians": [
+      {
+        "name": "Stella El-Sayed",
+        "phone": "070-836 88 81",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Mira El-Sayed",
+        "phone": "070-705 39 74",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6A-24",
+    "name": "Erik Svensson",
+    "classId": "6A",
+    "birthDate": "2014-01-25",
+    "avatar": "ES",
+    "guardians": [
+      {
+        "name": "Yusuf Andersson",
+        "phone": "070-419 88 88",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Tuva Lund",
+        "phone": "070-864 67 79",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6A-25",
+    "name": "Edvin Ahmed",
+    "classId": "6A",
+    "birthDate": "2014-11-14",
+    "avatar": "EA",
+    "guardians": [
+      {
+        "name": "Felicia Olsson",
+        "phone": "070-828 81 88",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Linnea Larsson",
+        "phone": "070-948 87 77",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6A-26",
+    "name": "Klara Berg",
+    "classId": "6A",
+    "birthDate": "2014-08-01",
+    "avatar": "KB",
+    "guardians": [
+      {
+        "name": "Selma Sundberg",
+        "phone": "070-262 67 81",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Felicia Bergström",
+        "phone": "070-957 10 67",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6A-27",
+    "name": "Arvid Lund",
+    "classId": "6A",
+    "birthDate": "2014-04-14",
+    "avatar": "AL",
+    "guardians": [
+      {
+        "name": "Liam Sjöberg",
+        "phone": "070-521 45 66",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Elin Sundberg",
+        "phone": "070-891 16 49",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6B-1",
+    "name": "Erik Petersson",
+    "classId": "6B",
+    "birthDate": "2014-11-17",
+    "avatar": "EP",
+    "guardians": [
+      {
+        "name": "Elin El-Sayed",
+        "phone": "070-155 43 40",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Aisha Patel",
+        "phone": "070-140 24 31",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6B-2",
+    "name": "Hilda Persson",
+    "classId": "6B",
+    "birthDate": "2014-02-08",
+    "avatar": "HP",
+    "guardians": [
+      {
+        "name": "Noor Yilmaz",
+        "phone": "070-685 14 12",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Klara Wallin",
+        "phone": "070-945 82 61",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6B-3",
+    "name": "Loke Khan",
+    "classId": "6B",
+    "birthDate": "2014-04-25",
+    "avatar": "LK",
+    "guardians": [
+      {
+        "name": "Yusuf Petersson",
+        "phone": "070-240 66 67",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Linnea Nilsson",
+        "phone": "070-775 42 83",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6B-4",
+    "name": "Folke Andersson",
+    "classId": "6B",
+    "birthDate": "2014-06-12",
+    "avatar": "FA",
+    "guardians": [
+      {
+        "name": "Astrid Yilmaz",
+        "phone": "070-619 21 24",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6B-5",
+    "name": "Arvid Patel",
+    "classId": "6B",
+    "birthDate": "2014-06-24",
+    "avatar": "AP",
+    "guardians": [
+      {
+        "name": "Yusuf Olsson",
+        "phone": "070-531 87 11",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Albin El-Sayed",
+        "phone": "070-924 59 63",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6B-6",
+    "name": "Oscar Olsson",
+    "classId": "6B",
+    "birthDate": "2014-02-07",
+    "avatar": "OO",
+    "guardians": [
+      {
+        "name": "Charlie Lindqvist",
+        "phone": "070-485 30 76",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6B-7",
+    "name": "Felicia Sundberg",
+    "classId": "6B",
+    "birthDate": "2014-03-25",
+    "avatar": "FS",
+    "guardians": [
+      {
+        "name": "Astrid Khan",
+        "phone": "070-713 57 15",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Felix Sundberg",
+        "phone": "070-365 55 43",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6B-8",
+    "name": "Lykke Nilsson",
+    "classId": "6B",
+    "birthDate": "2014-05-04",
+    "avatar": "LN",
+    "guardians": [
+      {
+        "name": "Alvar Andersson",
+        "phone": "070-243 77 97",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6B-9",
+    "name": "Charlie Sundberg",
+    "classId": "6B",
+    "birthDate": "2014-01-20",
+    "avatar": "CS",
+    "guardians": [
+      {
+        "name": "Selma Yilmaz",
+        "phone": "070-488 36 47",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Anna Persson",
+        "phone": "070-598 90 81",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6B-10",
+    "name": "Yusuf Svensson",
+    "classId": "6B",
+    "birthDate": "2014-10-23",
+    "avatar": "YS",
+    "guardians": [
+      {
+        "name": "Otto Persson",
+        "phone": "070-493 44 57",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Hampus Sundberg",
+        "phone": "070-877 95 58",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6B-11",
+    "name": "Alva Eriksson",
+    "classId": "6B",
+    "birthDate": "2014-05-24",
+    "avatar": "AE",
+    "guardians": [
+      {
+        "name": "Algot Yilmaz",
+        "phone": "070-422 44 59",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Ester Hellström",
+        "phone": "070-182 92 28",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6B-12",
+    "name": "Loke Holm",
+    "classId": "6B",
+    "birthDate": "2014-12-22",
+    "avatar": "LH",
+    "guardians": [
+      {
+        "name": "Hugo Nilsson",
+        "phone": "070-277 36 54",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6B-13",
+    "name": "Nora Hellström",
+    "classId": "6B",
+    "birthDate": "2014-03-23",
+    "avatar": "NH",
+    "guardians": [
+      {
+        "name": "Hilda Sjöberg",
+        "phone": "070-438 67 36",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Saga Lindqvist",
+        "phone": "070-957 21 41",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6B-14",
+    "name": "Ida Wallin",
+    "classId": "6B",
+    "birthDate": "2014-04-18",
+    "avatar": "IW",
+    "guardians": [
+      {
+        "name": "Erik Nilsson",
+        "phone": "070-768 47 48",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Stella Ahmed",
+        "phone": "070-661 89 20",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6B-15",
+    "name": "Albin Svensson",
+    "classId": "6B",
+    "birthDate": "2014-04-10",
+    "avatar": "AS",
+    "guardians": [
+      {
+        "name": "Hilda Ahmed",
+        "phone": "070-123 20 53",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Liam Patel",
+        "phone": "070-291 59 83",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6B-16",
+    "name": "Otto Karlsson",
+    "classId": "6B",
+    "birthDate": "2014-03-28",
+    "avatar": "OK",
+    "guardians": [
+      {
+        "name": "Loke Andersson",
+        "phone": "070-302 75 50",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6B-17",
+    "name": "Anna Yilmaz",
+    "classId": "6B",
+    "birthDate": "2014-09-04",
+    "avatar": "AY",
+    "guardians": [
+      {
+        "name": "Sara Yilmaz",
+        "phone": "070-980 57 34",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Folke Persson",
+        "phone": "070-407 33 39",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6B-18",
+    "name": "Albin Patel",
+    "classId": "6B",
+    "birthDate": "2014-02-18",
+    "avatar": "AP",
+    "guardians": [
+      {
+        "name": "Stella Bergström",
+        "phone": "070-735 10 48",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Yusuf Sjöberg",
+        "phone": "070-437 73 22",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6B-19",
+    "name": "Aisha Ahmed",
+    "classId": "6B",
+    "birthDate": "2014-06-02",
+    "avatar": "AA",
+    "guardians": [
+      {
+        "name": "Arvid Berg",
+        "phone": "070-415 45 56",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Charlie Khan",
+        "phone": "070-391 15 86",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6B-20",
+    "name": "Linus Bergström",
+    "classId": "6B",
+    "birthDate": "2014-09-11",
+    "avatar": "LB",
+    "guardians": [
+      {
+        "name": "Karim Persson",
+        "phone": "070-919 73 55",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Felix Yilmaz",
+        "phone": "070-271 40 53",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6B-21",
+    "name": "Ester Karlsson",
+    "classId": "6B",
+    "birthDate": "2014-11-18",
+    "avatar": "EK",
+    "guardians": [
+      {
+        "name": "Sigrid El-Sayed",
+        "phone": "070-449 93 47",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6B-22",
+    "name": "Charlie Patel",
+    "classId": "6B",
+    "birthDate": "2014-12-15",
+    "avatar": "CP",
+    "guardians": [
+      {
+        "name": "Anna Khan",
+        "phone": "070-994 82 28",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6B-23",
+    "name": "Yusuf Holm",
+    "classId": "6B",
+    "birthDate": "2014-10-02",
+    "avatar": "YH",
+    "guardians": [
+      {
+        "name": "Yusuf El-Sayed",
+        "phone": "070-705 68 55",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-6B-24",
+    "name": "Klara Olsson",
+    "classId": "6B",
+    "birthDate": "2014-12-25",
+    "avatar": "KO",
+    "guardians": [
+      {
+        "name": "Ebba Karlsson",
+        "phone": "070-183 20 99",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Alva Sundberg",
+        "phone": "070-360 70 90",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6B-25",
+    "name": "Vera Khan",
+    "classId": "6B",
+    "birthDate": "2014-12-25",
+    "avatar": "VK",
+    "guardians": [
+      {
+        "name": "Lykke Eriksson",
+        "phone": "070-388 18 69",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Loke Eriksson",
+        "phone": "070-839 65 27",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-6B-26",
+    "name": "Ida Karlsson",
+    "classId": "6B",
+    "birthDate": "2014-10-23",
+    "avatar": "IK",
+    "guardians": [
+      {
+        "name": "Linus Eriksson",
+        "phone": "070-518 98 31",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Charlie Petersson",
+        "phone": "070-344 53 47",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-elias",
+    "name": "Elias Bergström",
+    "classId": "7A",
+    "birthDate": "2013-09-04",
+    "avatar": "EB",
+    "guardians": [
+      {
+        "name": "Karin Bergström",
+        "phone": "070-555 12 34",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Mikael Bergström",
+        "phone": "070-555 56 78",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7A-2",
+    "name": "Ester Eriksson",
+    "classId": "7A",
+    "birthDate": "2013-05-26",
+    "avatar": "EE",
+    "guardians": [
+      {
+        "name": "Algot Wallin",
+        "phone": "070-559 23 87",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Agnes Lindgren",
+        "phone": "070-959 63 17",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7A-3",
+    "name": "Ebba Yilmaz",
+    "classId": "7A",
+    "birthDate": "2013-01-17",
+    "avatar": "EY",
+    "guardians": [
+      {
+        "name": "Edvin Bergström",
+        "phone": "070-235 52 24",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Iris Nilsson",
+        "phone": "070-610 60 71",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7A-4",
+    "name": "Nora Olsson",
+    "classId": "7A",
+    "birthDate": "2013-08-06",
+    "avatar": "NO",
+    "guardians": [
+      {
+        "name": "Felicia Larsson",
+        "phone": "070-735 74 43",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Vera Larsson",
+        "phone": "070-185 50 28",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7A-5",
+    "name": "Otto Khan",
+    "classId": "7A",
+    "birthDate": "2013-02-21",
+    "avatar": "OK",
+    "guardians": [
+      {
+        "name": "Hilda Lindgren",
+        "phone": "070-261 89 55",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-7A-6",
+    "name": "Viggo Olsson",
+    "classId": "7A",
+    "birthDate": "2013-07-08",
+    "avatar": "VO",
+    "guardians": [
+      {
+        "name": "Oscar Johansson",
+        "phone": "070-603 25 89",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Omar Hellström",
+        "phone": "070-611 96 59",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-7A-7",
+    "name": "Hilda Larsson",
+    "classId": "7A",
+    "birthDate": "2013-11-28",
+    "avatar": "HL",
+    "guardians": [
+      {
+        "name": "Klara Persson",
+        "phone": "070-903 57 58",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Lykke Nilsson",
+        "phone": "070-887 96 56",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7A-8",
+    "name": "Sofia Karlsson",
+    "classId": "7A",
+    "birthDate": "2013-03-17",
+    "avatar": "SK",
+    "guardians": [
+      {
+        "name": "Linus Sundberg",
+        "phone": "070-229 81 20",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Vidar Ahmed",
+        "phone": "070-187 88 45",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7A-9",
+    "name": "Anna Berg",
+    "classId": "7A",
+    "birthDate": "2013-05-05",
+    "avatar": "AB",
+    "guardians": [
+      {
+        "name": "Ebba Sjöberg",
+        "phone": "070-379 98 64",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Sara Andersson",
+        "phone": "070-313 72 27",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7A-10",
+    "name": "Melker Hellström",
+    "classId": "7A",
+    "birthDate": "2013-06-18",
+    "avatar": "MH",
+    "guardians": [
+      {
+        "name": "Theo Hellström",
+        "phone": "070-455 18 11",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Edvin Svensson",
+        "phone": "070-363 50 91",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-7A-11",
+    "name": "Tilde Eriksson",
+    "classId": "7A",
+    "birthDate": "2013-07-01",
+    "avatar": "TE",
+    "guardians": [
+      {
+        "name": "Folke Wallin",
+        "phone": "070-455 20 40",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Albin Sjöberg",
+        "phone": "070-339 19 58",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7A-12",
+    "name": "Noor Khan",
+    "classId": "7A",
+    "birthDate": "2013-06-09",
+    "avatar": "NK",
+    "guardians": [
+      {
+        "name": "Linus Svensson",
+        "phone": "070-381 15 62",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Viggo Khan",
+        "phone": "070-239 71 17",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7A-13",
+    "name": "Astrid Eriksson",
+    "classId": "7A",
+    "birthDate": "2013-04-15",
+    "avatar": "AE",
+    "guardians": [
+      {
+        "name": "Selma Johansson",
+        "phone": "070-231 92 76",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Edvin Patel",
+        "phone": "070-965 26 59",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7A-14",
+    "name": "Otto Sjöberg",
+    "classId": "7A",
+    "birthDate": "2013-02-19",
+    "avatar": "OS",
+    "guardians": [
+      {
+        "name": "Sara Patel",
+        "phone": "070-907 72 82",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-7A-15",
+    "name": "Lucas Patel",
+    "classId": "7A",
+    "birthDate": "2013-09-17",
+    "avatar": "LP",
+    "guardians": [
+      {
+        "name": "Maja Petersson",
+        "phone": "070-815 74 83",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Alva Svensson",
+        "phone": "070-607 44 82",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-7A-16",
+    "name": "Yusuf Ahmed",
+    "classId": "7A",
+    "birthDate": "2013-04-26",
+    "avatar": "YA",
+    "guardians": [
+      {
+        "name": "Ester Andersson",
+        "phone": "070-466 71 47",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-7A-17",
+    "name": "Otto Berg",
+    "classId": "7A",
+    "birthDate": "2013-02-28",
+    "avatar": "OB",
+    "guardians": [
+      {
+        "name": "Erik Lindqvist",
+        "phone": "070-891 25 49",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Agnes Nilsson",
+        "phone": "070-941 61 94",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-7A-18",
+    "name": "Folke Olsson",
+    "classId": "7A",
+    "birthDate": "2013-08-15",
+    "avatar": "FO",
+    "guardians": [
+      {
+        "name": "Vera Eriksson",
+        "phone": "070-417 40 61",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Hugo Eriksson",
+        "phone": "070-442 43 43",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-7A-19",
+    "name": "Sara Ahmed",
+    "classId": "7A",
+    "birthDate": "2013-01-27",
+    "avatar": "SA",
+    "guardians": [
+      {
+        "name": "Astrid Petersson",
+        "phone": "070-767 47 65",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Stella Karlsson",
+        "phone": "070-767 17 75",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7A-20",
+    "name": "Anton Berg",
+    "classId": "7A",
+    "birthDate": "2013-05-09",
+    "avatar": "AB",
+    "guardians": [
+      {
+        "name": "Oscar Bergström",
+        "phone": "070-142 46 62",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Selma Lund",
+        "phone": "070-118 75 99",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-7A-21",
+    "name": "Anna Andersson",
+    "classId": "7A",
+    "birthDate": "2013-08-17",
+    "avatar": "AA",
+    "guardians": [
+      {
+        "name": "Agnes Berg",
+        "phone": "070-343 38 51",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Selma Yilmaz",
+        "phone": "070-293 34 26",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7A-22",
+    "name": "Alvar Karlsson",
+    "classId": "7A",
+    "birthDate": "2013-10-22",
+    "avatar": "AK",
+    "guardians": [
+      {
+        "name": "Adrian Larsson",
+        "phone": "070-468 23 33",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Theo Sundberg",
+        "phone": "070-394 76 35",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-7A-23",
+    "name": "Linnea Nilsson",
+    "classId": "7A",
+    "birthDate": "2013-11-25",
+    "avatar": "LN",
+    "guardians": [
+      {
+        "name": "Hampus Sjöberg",
+        "phone": "070-519 90 97",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Anna Karlsson",
+        "phone": "070-419 21 36",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7A-24",
+    "name": "Vera Johansson",
+    "classId": "7A",
+    "birthDate": "2013-11-26",
+    "avatar": "VJ",
+    "guardians": [
+      {
+        "name": "Mira Yilmaz",
+        "phone": "070-494 60 63",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Tilde Ahmed",
+        "phone": "070-370 48 31",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7A-25",
+    "name": "Charlie Holm",
+    "classId": "7A",
+    "birthDate": "2013-10-24",
+    "avatar": "CH",
+    "guardians": [
+      {
+        "name": "Mira Lindgren",
+        "phone": "070-395 22 23",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Mira Johansson",
+        "phone": "070-245 68 17",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-7B-1",
+    "name": "Folke El-Sayed",
+    "classId": "7B",
+    "birthDate": "2013-09-04",
+    "avatar": "FE",
+    "guardians": [
+      {
+        "name": "Charlie Nilsson",
+        "phone": "070-671 64 13",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Mira Lindgren",
+        "phone": "070-803 87 33",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-7B-2",
+    "name": "Hampus Lindqvist",
+    "classId": "7B",
+    "birthDate": "2013-06-06",
+    "avatar": "HL",
+    "guardians": [
+      {
+        "name": "Algot Berg",
+        "phone": "070-142 99 99",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Edvin Ahmed",
+        "phone": "070-849 58 26",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-7B-3",
+    "name": "Agnes Johansson",
+    "classId": "7B",
+    "birthDate": "2013-02-06",
+    "avatar": "AJ",
+    "guardians": [
+      {
+        "name": "Olivia Wallin",
+        "phone": "070-438 35 88",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Lykke Olsson",
+        "phone": "070-820 23 13",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7B-4",
+    "name": "Mira El-Sayed",
+    "classId": "7B",
+    "birthDate": "2013-10-03",
+    "avatar": "ME",
+    "guardians": [
+      {
+        "name": "Alva Johansson",
+        "phone": "070-660 55 69",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Erik Yilmaz",
+        "phone": "070-717 69 81",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7B-5",
+    "name": "Tuva Nilsson",
+    "classId": "7B",
+    "birthDate": "2013-04-27",
+    "avatar": "TN",
+    "guardians": [
+      {
+        "name": "Mohammed Sjöberg",
+        "phone": "070-806 66 43",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Linus Larsson",
+        "phone": "070-538 18 53",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7B-6",
+    "name": "Adrian Hellström",
+    "classId": "7B",
+    "birthDate": "2013-09-19",
+    "avatar": "AH",
+    "guardians": [
+      {
+        "name": "Sofia Holm",
+        "phone": "070-877 70 99",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Anna Hellström",
+        "phone": "070-284 50 17",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-7B-7",
+    "name": "Aram Holm",
+    "classId": "7B",
+    "birthDate": "2013-02-10",
+    "avatar": "AH",
+    "guardians": [
+      {
+        "name": "Lucas Larsson",
+        "phone": "070-873 67 58",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Agnes Berg",
+        "phone": "070-856 74 63",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-7B-8",
+    "name": "Ester Nilsson",
+    "classId": "7B",
+    "birthDate": "2013-05-26",
+    "avatar": "EN",
+    "guardians": [
+      {
+        "name": "Wilma Sundberg",
+        "phone": "070-795 56 10",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Alva Johansson",
+        "phone": "070-452 91 12",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7B-9",
+    "name": "Ebba Svensson",
+    "classId": "7B",
+    "birthDate": "2013-07-12",
+    "avatar": "ES",
+    "guardians": [
+      {
+        "name": "Noor Hellström",
+        "phone": "070-641 38 43",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Yusuf Eriksson",
+        "phone": "070-873 10 43",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7B-10",
+    "name": "Otto Lindqvist",
+    "classId": "7B",
+    "birthDate": "2013-08-23",
+    "avatar": "OL",
+    "guardians": [
+      {
+        "name": "Ida Ahmed",
+        "phone": "070-412 12 70",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Charlie Eriksson",
+        "phone": "070-320 12 67",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-7B-11",
+    "name": "Vera Lindqvist",
+    "classId": "7B",
+    "birthDate": "2013-09-04",
+    "avatar": "VL",
+    "guardians": [
+      {
+        "name": "Erik Ahmed",
+        "phone": "070-109 69 88",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Felix Nilsson",
+        "phone": "070-591 96 83",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7B-12",
+    "name": "Aisha Svensson",
+    "classId": "7B",
+    "birthDate": "2013-08-11",
+    "avatar": "AS",
+    "guardians": [
+      {
+        "name": "Adrian Wallin",
+        "phone": "070-630 28 10",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7B-13",
+    "name": "Sigrid Andersson",
+    "classId": "7B",
+    "birthDate": "2013-10-23",
+    "avatar": "SA",
+    "guardians": [
+      {
+        "name": "Theo Nilsson",
+        "phone": "070-536 57 23",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Saga Persson",
+        "phone": "070-176 70 14",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7B-14",
+    "name": "Hampus Yilmaz",
+    "classId": "7B",
+    "birthDate": "2013-11-17",
+    "avatar": "HY",
+    "guardians": [
+      {
+        "name": "Arvid Holm",
+        "phone": "070-332 64 22",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Maja Andersson",
+        "phone": "070-548 14 10",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-7B-15",
+    "name": "Vera Sundberg",
+    "classId": "7B",
+    "birthDate": "2013-12-08",
+    "avatar": "VS",
+    "guardians": [
+      {
+        "name": "Aisha Hellström",
+        "phone": "070-954 63 13",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Wilma El-Sayed",
+        "phone": "070-844 41 89",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7B-16",
+    "name": "Viggo Karlsson",
+    "classId": "7B",
+    "birthDate": "2013-12-25",
+    "avatar": "VK",
+    "guardians": [
+      {
+        "name": "Sigrid Eriksson",
+        "phone": "070-600 55 87",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Arvid Larsson",
+        "phone": "070-165 60 70",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-7B-17",
+    "name": "Melker Ahmed",
+    "classId": "7B",
+    "birthDate": "2013-10-11",
+    "avatar": "MA",
+    "guardians": [
+      {
+        "name": "Felicia El-Sayed",
+        "phone": "070-171 39 63",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Vera Khan",
+        "phone": "070-312 72 44",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-7B-18",
+    "name": "Sigrid Johansson",
+    "classId": "7B",
+    "birthDate": "2013-08-24",
+    "avatar": "SJ",
+    "guardians": [
+      {
+        "name": "Edvin Johansson",
+        "phone": "070-568 15 32",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-7B-19",
+    "name": "Vidar Karlsson",
+    "classId": "7B",
+    "birthDate": "2013-04-21",
+    "avatar": "VK",
+    "guardians": [
+      {
+        "name": "Lykke Lindqvist",
+        "phone": "070-390 26 77",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-7B-20",
+    "name": "Charlie Lindqvist",
+    "classId": "7B",
+    "birthDate": "2013-11-21",
+    "avatar": "CL",
+    "guardians": [
+      {
+        "name": "Tuva Bergström",
+        "phone": "070-379 73 59",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Ida Khan",
+        "phone": "070-961 50 33",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-7B-21",
+    "name": "Linnea El-Sayed",
+    "classId": "7B",
+    "birthDate": "2013-02-09",
+    "avatar": "LE",
+    "guardians": [
+      {
+        "name": "Hampus Ahmed",
+        "phone": "070-301 62 10",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Elin Holm",
+        "phone": "070-558 67 72",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8A-1",
+    "name": "Viggo Svensson",
+    "classId": "8A",
+    "birthDate": "2012-10-20",
+    "avatar": "VS",
+    "guardians": [
+      {
+        "name": "Tilde Johansson",
+        "phone": "070-441 44 80",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Erik Lund",
+        "phone": "070-764 14 15",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8A-2",
+    "name": "Melker Sundberg",
+    "classId": "8A",
+    "birthDate": "2012-03-01",
+    "avatar": "MS",
+    "guardians": [
+      {
+        "name": "Viggo Yilmaz",
+        "phone": "070-183 70 63",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Sofia Bergström",
+        "phone": "070-781 37 56",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8A-3",
+    "name": "Melker Sundberg",
+    "classId": "8A",
+    "birthDate": "2012-07-08",
+    "avatar": "MS",
+    "guardians": [
+      {
+        "name": "Albin Sundberg",
+        "phone": "070-751 89 39",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Charlie El-Sayed",
+        "phone": "070-723 54 89",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8A-4",
+    "name": "Viggo Lindqvist",
+    "classId": "8A",
+    "birthDate": "2012-10-12",
+    "avatar": "VL",
+    "guardians": [
+      {
+        "name": "Otto Johansson",
+        "phone": "070-343 10 97",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Olivia Holm",
+        "phone": "070-590 62 25",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8A-5",
+    "name": "Alva Olsson",
+    "classId": "8A",
+    "birthDate": "2012-12-14",
+    "avatar": "AO",
+    "guardians": [
+      {
+        "name": "Omar Sjöberg",
+        "phone": "070-760 14 58",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Alvar Andersson",
+        "phone": "070-382 64 44",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8A-6",
+    "name": "Aram Johansson",
+    "classId": "8A",
+    "birthDate": "2012-12-14",
+    "avatar": "AJ",
+    "guardians": [
+      {
+        "name": "Theo Lindgren",
+        "phone": "070-202 10 12",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Selma Johansson",
+        "phone": "070-999 58 54",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8A-7",
+    "name": "Elias Patel",
+    "classId": "8A",
+    "birthDate": "2012-12-11",
+    "avatar": "EP",
+    "guardians": [
+      {
+        "name": "Loke Olsson",
+        "phone": "070-469 89 47",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8A-8",
+    "name": "Lykke Andersson",
+    "classId": "8A",
+    "birthDate": "2012-08-11",
+    "avatar": "LA",
+    "guardians": [
+      {
+        "name": "Ebba Svensson",
+        "phone": "070-906 28 87",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Mohammed Sjöberg",
+        "phone": "070-661 71 76",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8A-9",
+    "name": "Aisha Lindgren",
+    "classId": "8A",
+    "birthDate": "2012-02-05",
+    "avatar": "AL",
+    "guardians": [
+      {
+        "name": "Maja Berg",
+        "phone": "070-748 94 51",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Agnes Khan",
+        "phone": "070-779 44 97",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8A-10",
+    "name": "Agnes Patel",
+    "classId": "8A",
+    "birthDate": "2012-07-24",
+    "avatar": "AP",
+    "guardians": [
+      {
+        "name": "Lucas Persson",
+        "phone": "070-515 63 97",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Vidar Yilmaz",
+        "phone": "070-821 11 20",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8A-11",
+    "name": "Stella Sundberg",
+    "classId": "8A",
+    "birthDate": "2012-11-12",
+    "avatar": "SS",
+    "guardians": [
+      {
+        "name": "Lykke El-Sayed",
+        "phone": "070-207 24 45",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8A-12",
+    "name": "Lucas Yilmaz",
+    "classId": "8A",
+    "birthDate": "2012-10-16",
+    "avatar": "LY",
+    "guardians": [
+      {
+        "name": "Elin Johansson",
+        "phone": "070-260 94 86",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8A-13",
+    "name": "Maja Lindgren",
+    "classId": "8A",
+    "birthDate": "2012-09-19",
+    "avatar": "ML",
+    "guardians": [
+      {
+        "name": "Ida El-Sayed",
+        "phone": "070-680 11 24",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Noah Ahmed",
+        "phone": "070-427 43 52",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8A-14",
+    "name": "Klara Nilsson",
+    "classId": "8A",
+    "birthDate": "2012-03-02",
+    "avatar": "KN",
+    "guardians": [
+      {
+        "name": "Lykke Wallin",
+        "phone": "070-497 45 15",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Loke Karlsson",
+        "phone": "070-520 74 11",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8A-15",
+    "name": "Mira Larsson",
+    "classId": "8A",
+    "birthDate": "2012-08-11",
+    "avatar": "ML",
+    "guardians": [
+      {
+        "name": "Charlie Olsson",
+        "phone": "070-239 71 89",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8A-16",
+    "name": "Agnes Sundberg",
+    "classId": "8A",
+    "birthDate": "2012-06-28",
+    "avatar": "AS",
+    "guardians": [
+      {
+        "name": "Mira Olsson",
+        "phone": "070-926 64 33",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Algot Holm",
+        "phone": "070-806 90 65",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8A-17",
+    "name": "Viggo Yilmaz",
+    "classId": "8A",
+    "birthDate": "2012-06-05",
+    "avatar": "VY",
+    "guardians": [
+      {
+        "name": "Klara Eriksson",
+        "phone": "070-243 78 34",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Olivia Wallin",
+        "phone": "070-399 11 33",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8A-18",
+    "name": "Ebba Lund",
+    "classId": "8A",
+    "birthDate": "2012-04-08",
+    "avatar": "EL",
+    "guardians": [
+      {
+        "name": "Liam Johansson",
+        "phone": "070-385 84 28",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8A-19",
+    "name": "Alva Lund",
+    "classId": "8A",
+    "birthDate": "2012-10-02",
+    "avatar": "AL",
+    "guardians": [
+      {
+        "name": "Karim Nilsson",
+        "phone": "070-138 34 39",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Lykke Petersson",
+        "phone": "070-452 83 14",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8A-20",
+    "name": "Felicia Bergström",
+    "classId": "8A",
+    "birthDate": "2012-03-01",
+    "avatar": "FB",
+    "guardians": [
+      {
+        "name": "Adrian Eriksson",
+        "phone": "070-755 28 50",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Ester Wallin",
+        "phone": "070-444 74 82",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8A-21",
+    "name": "Anna Patel",
+    "classId": "8A",
+    "birthDate": "2012-06-25",
+    "avatar": "AP",
+    "guardians": [
+      {
+        "name": "Tilde Nilsson",
+        "phone": "070-397 14 53",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Liam Nilsson",
+        "phone": "070-361 58 53",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8A-22",
+    "name": "Lucas Lund",
+    "classId": "8A",
+    "birthDate": "2012-09-20",
+    "avatar": "LL",
+    "guardians": [
+      {
+        "name": "Iris Andersson",
+        "phone": "070-865 83 49",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8A-23",
+    "name": "Ebba El-Sayed",
+    "classId": "8A",
+    "birthDate": "2012-02-08",
+    "avatar": "EE",
+    "guardians": [
+      {
+        "name": "Linus Nilsson",
+        "phone": "070-834 45 32",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8A-24",
+    "name": "Tilde Petersson",
+    "classId": "8A",
+    "birthDate": "2012-04-14",
+    "avatar": "TP",
+    "guardians": [
+      {
+        "name": "Wilma Karlsson",
+        "phone": "070-871 93 62",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Aisha Larsson",
+        "phone": "070-876 11 46",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8B-1",
+    "name": "Oscar Ahmed",
+    "classId": "8B",
+    "birthDate": "2012-02-03",
+    "avatar": "OA",
+    "guardians": [
+      {
+        "name": "Karim Wallin",
+        "phone": "070-550 10 35",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8B-2",
+    "name": "Saga Petersson",
+    "classId": "8B",
+    "birthDate": "2012-07-14",
+    "avatar": "SP",
+    "guardians": [
+      {
+        "name": "Liam Holm",
+        "phone": "070-650 82 34",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Nora Karlsson",
+        "phone": "070-988 41 78",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8B-3",
+    "name": "Astrid Khan",
+    "classId": "8B",
+    "birthDate": "2012-01-13",
+    "avatar": "AK",
+    "guardians": [
+      {
+        "name": "Tilde Karlsson",
+        "phone": "070-138 48 42",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Lykke Hellström",
+        "phone": "070-451 65 23",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8B-4",
+    "name": "Algot Wallin",
+    "classId": "8B",
+    "birthDate": "2012-05-10",
+    "avatar": "AW",
+    "guardians": [
+      {
+        "name": "Saga Eriksson",
+        "phone": "070-451 96 43",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8B-5",
+    "name": "Anna Lund",
+    "classId": "8B",
+    "birthDate": "2012-09-23",
+    "avatar": "AL",
+    "guardians": [
+      {
+        "name": "Edvin Larsson",
+        "phone": "070-718 24 69",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Ester Larsson",
+        "phone": "070-689 47 36",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8B-6",
+    "name": "Sofia Persson",
+    "classId": "8B",
+    "birthDate": "2012-12-25",
+    "avatar": "SP",
+    "guardians": [
+      {
+        "name": "Yusuf Berg",
+        "phone": "070-906 90 27",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Agnes Nilsson",
+        "phone": "070-852 80 21",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8B-7",
+    "name": "Hilda Sjöberg",
+    "classId": "8B",
+    "birthDate": "2012-02-26",
+    "avatar": "HS",
+    "guardians": [
+      {
+        "name": "Algot Bergström",
+        "phone": "070-119 59 67",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Astrid Andersson",
+        "phone": "070-940 16 89",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8B-8",
+    "name": "Olivia Khan",
+    "classId": "8B",
+    "birthDate": "2012-03-23",
+    "avatar": "OK",
+    "guardians": [
+      {
+        "name": "Aisha Berg",
+        "phone": "070-157 19 10",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Vidar Yilmaz",
+        "phone": "070-953 35 60",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8B-9",
+    "name": "Alvar Yilmaz",
+    "classId": "8B",
+    "birthDate": "2012-02-19",
+    "avatar": "AY",
+    "guardians": [
+      {
+        "name": "Olivia Larsson",
+        "phone": "070-120 63 36",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Selma Sundberg",
+        "phone": "070-891 46 23",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8B-10",
+    "name": "Hampus Yilmaz",
+    "classId": "8B",
+    "birthDate": "2012-01-12",
+    "avatar": "HY",
+    "guardians": [
+      {
+        "name": "Liam Sjöberg",
+        "phone": "070-908 99 54",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Iris Johansson",
+        "phone": "070-754 49 68",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8B-11",
+    "name": "Lykke Khan",
+    "classId": "8B",
+    "birthDate": "2012-11-03",
+    "avatar": "LK",
+    "guardians": [
+      {
+        "name": "Mira Patel",
+        "phone": "070-721 37 64",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Adrian Hellström",
+        "phone": "070-542 45 16",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8B-12",
+    "name": "Aram Wallin",
+    "classId": "8B",
+    "birthDate": "2012-08-20",
+    "avatar": "AW",
+    "guardians": [
+      {
+        "name": "Lucas Berg",
+        "phone": "070-459 58 67",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Sigrid Andersson",
+        "phone": "070-255 33 47",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8B-13",
+    "name": "Agnes Olsson",
+    "classId": "8B",
+    "birthDate": "2012-04-06",
+    "avatar": "AO",
+    "guardians": [
+      {
+        "name": "Ebba Lindgren",
+        "phone": "070-122 71 63",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Ebba Bergström",
+        "phone": "070-793 14 70",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8B-14",
+    "name": "Saga Holm",
+    "classId": "8B",
+    "birthDate": "2012-11-18",
+    "avatar": "SH",
+    "guardians": [
+      {
+        "name": "Alva Holm",
+        "phone": "070-610 77 51",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Hampus Ahmed",
+        "phone": "070-356 77 85",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8B-15",
+    "name": "Felix Wallin",
+    "classId": "8B",
+    "birthDate": "2012-04-28",
+    "avatar": "FW",
+    "guardians": [
+      {
+        "name": "Lucas Yilmaz",
+        "phone": "070-123 76 31",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Loke Petersson",
+        "phone": "070-744 43 93",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8B-16",
+    "name": "Otto Lund",
+    "classId": "8B",
+    "birthDate": "2012-09-07",
+    "avatar": "OL",
+    "guardians": [
+      {
+        "name": "Aram Hellström",
+        "phone": "070-461 66 94",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Selma Lindgren",
+        "phone": "070-157 92 93",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8B-17",
+    "name": "Viggo Bergström",
+    "classId": "8B",
+    "birthDate": "2012-01-12",
+    "avatar": "VB",
+    "guardians": [
+      {
+        "name": "Adrian Olsson",
+        "phone": "070-724 50 60",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Nora Lindgren",
+        "phone": "070-395 43 86",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8B-18",
+    "name": "Viggo Khan",
+    "classId": "8B",
+    "birthDate": "2012-04-15",
+    "avatar": "VK",
+    "guardians": [
+      {
+        "name": "Viggo Holm",
+        "phone": "070-912 26 18",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Erik Berg",
+        "phone": "070-558 76 72",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8B-19",
+    "name": "Noah Lindgren",
+    "classId": "8B",
+    "birthDate": "2012-06-15",
+    "avatar": "NL",
+    "guardians": [
+      {
+        "name": "Mohammed Sundberg",
+        "phone": "070-125 84 58",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8B-20",
+    "name": "Vidar Patel",
+    "classId": "8B",
+    "birthDate": "2012-08-01",
+    "avatar": "VP",
+    "guardians": [
+      {
+        "name": "Alvar Karlsson",
+        "phone": "070-559 49 21",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Arvid Holm",
+        "phone": "070-163 45 91",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8B-21",
+    "name": "Mohammed Wallin",
+    "classId": "8B",
+    "birthDate": "2012-08-07",
+    "avatar": "MW",
+    "guardians": [
+      {
+        "name": "Felicia Eriksson",
+        "phone": "070-547 35 19",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8B-22",
+    "name": "Selma Persson",
+    "classId": "8B",
+    "birthDate": "2012-01-25",
+    "avatar": "SP",
+    "guardians": [
+      {
+        "name": "Mira Eriksson",
+        "phone": "070-597 41 73",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8B-23",
+    "name": "Wilma Eriksson",
+    "classId": "8B",
+    "birthDate": "2012-05-02",
+    "avatar": "WE",
+    "guardians": [
+      {
+        "name": "Alvar Hellström",
+        "phone": "070-914 34 44",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Mohammed Yilmaz",
+        "phone": "070-460 45 29",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-8B-24",
+    "name": "Otto Karlsson",
+    "classId": "8B",
+    "birthDate": "2012-03-21",
+    "avatar": "OK",
+    "guardians": [
+      {
+        "name": "Agnes Petersson",
+        "phone": "070-727 63 55",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Iris Persson",
+        "phone": "070-248 40 67",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-8B-25",
+    "name": "Saga Holm",
+    "classId": "8B",
+    "birthDate": "2012-12-09",
+    "avatar": "SH",
+    "guardians": [
+      {
+        "name": "Linus Lindgren",
+        "phone": "070-465 84 58",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Elias Patel",
+        "phone": "070-861 29 97",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-9A-1",
+    "name": "Alva Ahmed",
+    "classId": "9A",
+    "birthDate": "2011-10-06",
+    "avatar": "AA",
+    "guardians": [
+      {
+        "name": "Charlie Andersson",
+        "phone": "070-973 53 80",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Wilma Sundberg",
+        "phone": "070-101 30 49",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-9A-2",
+    "name": "Hampus Eriksson",
+    "classId": "9A",
+    "birthDate": "2011-03-21",
+    "avatar": "HE",
+    "guardians": [
+      {
+        "name": "Algot Hellström",
+        "phone": "070-132 41 15",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9A-3",
+    "name": "Yusuf Lindgren",
+    "classId": "9A",
+    "birthDate": "2011-09-12",
+    "avatar": "YL",
+    "guardians": [
+      {
+        "name": "Arvid El-Sayed",
+        "phone": "070-630 29 37",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Viggo Andersson",
+        "phone": "070-116 22 32",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9A-4",
+    "name": "Elin Bergström",
+    "classId": "9A",
+    "birthDate": "2011-04-14",
+    "avatar": "EB",
+    "guardians": [
+      {
+        "name": "Mohammed Johansson",
+        "phone": "070-864 65 50",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Vera Lindqvist",
+        "phone": "070-925 85 42",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-9A-5",
+    "name": "Folke Patel",
+    "classId": "9A",
+    "birthDate": "2011-11-14",
+    "avatar": "FP",
+    "guardians": [
+      {
+        "name": "Ida Bergström",
+        "phone": "070-122 93 55",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Klara Khan",
+        "phone": "070-759 50 45",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9A-6",
+    "name": "Ebba Andersson",
+    "classId": "9A",
+    "birthDate": "2011-04-12",
+    "avatar": "EA",
+    "guardians": [
+      {
+        "name": "Astrid Ahmed",
+        "phone": "070-206 23 52",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Charlie Holm",
+        "phone": "070-517 98 40",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-9A-7",
+    "name": "Alvar Eriksson",
+    "classId": "9A",
+    "birthDate": "2011-09-08",
+    "avatar": "AE",
+    "guardians": [
+      {
+        "name": "Klara Yilmaz",
+        "phone": "070-215 36 43",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Sara Andersson",
+        "phone": "070-201 49 28",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9A-8",
+    "name": "Karim Persson",
+    "classId": "9A",
+    "birthDate": "2011-12-01",
+    "avatar": "KP",
+    "guardians": [
+      {
+        "name": "Felix Berg",
+        "phone": "070-149 41 25",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Charlie Johansson",
+        "phone": "070-710 82 98",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9A-9",
+    "name": "Theo Persson",
+    "classId": "9A",
+    "birthDate": "2011-03-20",
+    "avatar": "TP",
+    "guardians": [
+      {
+        "name": "Lucas Petersson",
+        "phone": "070-908 39 90",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Klara Andersson",
+        "phone": "070-244 17 70",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9A-10",
+    "name": "Lykke Larsson",
+    "classId": "9A",
+    "birthDate": "2011-04-08",
+    "avatar": "LL",
+    "guardians": [
+      {
+        "name": "Ester Patel",
+        "phone": "070-692 30 58",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-9A-11",
+    "name": "Folke Holm",
+    "classId": "9A",
+    "birthDate": "2011-07-08",
+    "avatar": "FH",
+    "guardians": [
+      {
+        "name": "Sara Johansson",
+        "phone": "070-406 79 72",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Omar Hellström",
+        "phone": "070-400 13 18",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9A-12",
+    "name": "Arvid Khan",
+    "classId": "9A",
+    "birthDate": "2011-11-12",
+    "avatar": "AK",
+    "guardians": [
+      {
+        "name": "Linus Petersson",
+        "phone": "070-365 27 27",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Hampus Persson",
+        "phone": "070-934 78 60",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9A-13",
+    "name": "Erik Lindqvist",
+    "classId": "9A",
+    "birthDate": "2011-02-13",
+    "avatar": "EL",
+    "guardians": [
+      {
+        "name": "Omar Wallin",
+        "phone": "070-248 58 64",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Linus Lindgren",
+        "phone": "070-493 46 95",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9A-14",
+    "name": "Sofia Andersson",
+    "classId": "9A",
+    "birthDate": "2011-04-11",
+    "avatar": "SA",
+    "guardians": [
+      {
+        "name": "Tuva Karlsson",
+        "phone": "070-957 81 95",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Nora Sjöberg",
+        "phone": "070-877 97 33",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-9A-15",
+    "name": "Anna Hellström",
+    "classId": "9A",
+    "birthDate": "2011-04-07",
+    "avatar": "AH",
+    "guardians": [
+      {
+        "name": "Wilma Ahmed",
+        "phone": "070-691 96 27",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Anton Andersson",
+        "phone": "070-286 50 53",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-9A-16",
+    "name": "Arvid Andersson",
+    "classId": "9A",
+    "birthDate": "2011-04-01",
+    "avatar": "AA",
+    "guardians": [
+      {
+        "name": "Anton Johansson",
+        "phone": "070-350 14 42",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9A-17",
+    "name": "Albin Lindqvist",
+    "classId": "9A",
+    "birthDate": "2011-06-24",
+    "avatar": "AL",
+    "guardians": [
+      {
+        "name": "Otto Lindqvist",
+        "phone": "070-281 75 28",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Felicia Lindqvist",
+        "phone": "070-834 15 50",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9A-18",
+    "name": "Liam Patel",
+    "classId": "9A",
+    "birthDate": "2011-08-05",
+    "avatar": "LP",
+    "guardians": [
+      {
+        "name": "Aram Khan",
+        "phone": "070-115 41 31",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Mira El-Sayed",
+        "phone": "070-342 98 50",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9A-19",
+    "name": "Omar Lund",
+    "classId": "9A",
+    "birthDate": "2011-09-11",
+    "avatar": "OL",
+    "guardians": [
+      {
+        "name": "Sofia Holm",
+        "phone": "070-773 89 26",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Yusuf Berg",
+        "phone": "070-676 83 42",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9A-20",
+    "name": "Noah Nilsson",
+    "classId": "9A",
+    "birthDate": "2011-09-15",
+    "avatar": "NN",
+    "guardians": [
+      {
+        "name": "Lucas Johansson",
+        "phone": "070-457 39 13",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Liam Lindgren",
+        "phone": "070-935 61 27",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9B-1",
+    "name": "Maja El-Sayed",
+    "classId": "9B",
+    "birthDate": "2011-08-10",
+    "avatar": "ME",
+    "guardians": [
+      {
+        "name": "Elias Lund",
+        "phone": "070-726 83 64",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Hilda Nilsson",
+        "phone": "070-320 95 96",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-9B-2",
+    "name": "Maja Wallin",
+    "classId": "9B",
+    "birthDate": "2011-07-02",
+    "avatar": "MW",
+    "guardians": [
+      {
+        "name": "Linus Sundberg",
+        "phone": "070-981 56 69",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-9B-3",
+    "name": "Agnes Olsson",
+    "classId": "9B",
+    "birthDate": "2011-10-18",
+    "avatar": "AO",
+    "guardians": [
+      {
+        "name": "Wilma Olsson",
+        "phone": "070-509 73 57",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Lykke Berg",
+        "phone": "070-261 21 66",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-9B-4",
+    "name": "Noah Persson",
+    "classId": "9B",
+    "birthDate": "2011-05-06",
+    "avatar": "NP",
+    "guardians": [
+      {
+        "name": "Agnes Lindgren",
+        "phone": "070-339 33 80",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Nora Nilsson",
+        "phone": "070-365 68 55",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9B-5",
+    "name": "Sara Olsson",
+    "classId": "9B",
+    "birthDate": "2011-10-20",
+    "avatar": "SO",
+    "guardians": [
+      {
+        "name": "Alva Sjöberg",
+        "phone": "070-993 76 94",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Aram Bergström",
+        "phone": "070-395 18 37",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-9B-6",
+    "name": "Liam Karlsson",
+    "classId": "9B",
+    "birthDate": "2011-02-04",
+    "avatar": "LK",
+    "guardians": [
+      {
+        "name": "Anton Johansson",
+        "phone": "070-673 21 11",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9B-7",
+    "name": "Linus Sjöberg",
+    "classId": "9B",
+    "birthDate": "2011-04-13",
+    "avatar": "LS",
+    "guardians": [
+      {
+        "name": "Ida Holm",
+        "phone": "070-418 50 62",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9B-8",
+    "name": "Loke Wallin",
+    "classId": "9B",
+    "birthDate": "2011-03-13",
+    "avatar": "LW",
+    "guardians": [
+      {
+        "name": "Lucas Ahmed",
+        "phone": "070-229 76 69",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9B-9",
+    "name": "Selma Ahmed",
+    "classId": "9B",
+    "birthDate": "2011-07-20",
+    "avatar": "SA",
+    "guardians": [
+      {
+        "name": "Klara Petersson",
+        "phone": "070-707 69 93",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Sofia Hellström",
+        "phone": "070-934 94 29",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-9B-10",
+    "name": "Noah Larsson",
+    "classId": "9B",
+    "birthDate": "2011-08-25",
+    "avatar": "NL",
+    "guardians": [
+      {
+        "name": "Noah Karlsson",
+        "phone": "070-162 81 78",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9B-11",
+    "name": "Mira Wallin",
+    "classId": "9B",
+    "birthDate": "2011-08-02",
+    "avatar": "MW",
+    "guardians": [
+      {
+        "name": "Elias Yilmaz",
+        "phone": "070-657 95 23",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Wilma Olsson",
+        "phone": "070-442 86 55",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-9B-12",
+    "name": "Edvin Persson",
+    "classId": "9B",
+    "birthDate": "2011-03-03",
+    "avatar": "EP",
+    "guardians": [
+      {
+        "name": "Yusuf Larsson",
+        "phone": "070-586 95 25",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9B-13",
+    "name": "Selma Svensson",
+    "classId": "9B",
+    "birthDate": "2011-08-24",
+    "avatar": "SS",
+    "guardians": [
+      {
+        "name": "Melker Andersson",
+        "phone": "070-798 11 43",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-9B-14",
+    "name": "Felix Hellström",
+    "classId": "9B",
+    "birthDate": "2011-05-25",
+    "avatar": "FH",
+    "guardians": [
+      {
+        "name": "Karim Bergström",
+        "phone": "070-776 74 77",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9B-15",
+    "name": "Sofia Khan",
+    "classId": "9B",
+    "birthDate": "2011-03-25",
+    "avatar": "SK",
+    "guardians": [
+      {
+        "name": "Vera Berg",
+        "phone": "070-221 73 97",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Felix Persson",
+        "phone": "070-831 56 31",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-9B-16",
+    "name": "Elias Olsson",
+    "classId": "9B",
+    "birthDate": "2011-08-19",
+    "avatar": "EO",
+    "guardians": [
+      {
+        "name": "Alva Karlsson",
+        "phone": "070-825 50 77",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Felix Nilsson",
+        "phone": "070-810 31 68",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9B-17",
+    "name": "Linus Patel",
+    "classId": "9B",
+    "birthDate": "2011-11-10",
+    "avatar": "LP",
+    "guardians": [
+      {
+        "name": "Lucas Larsson",
+        "phone": "070-455 21 49",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Aram Holm",
+        "phone": "070-715 89 98",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9B-18",
+    "name": "Lykke Nilsson",
+    "classId": "9B",
+    "birthDate": "2011-01-28",
+    "avatar": "LN",
+    "guardians": [
+      {
+        "name": "Mira Olsson",
+        "phone": "070-910 73 14",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Vidar Hellström",
+        "phone": "070-545 49 30",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-9B-19",
+    "name": "Nora Sundberg",
+    "classId": "9B",
+    "birthDate": "2011-03-14",
+    "avatar": "NS",
+    "guardians": [
+      {
+        "name": "Liam Eriksson",
+        "phone": "070-389 28 61",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Charlie Eriksson",
+        "phone": "070-299 91 45",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "F"
+  },
+  {
+    "id": "s-9B-20",
+    "name": "Aram El-Sayed",
+    "classId": "9B",
+    "birthDate": "2011-03-27",
+    "avatar": "AE",
+    "guardians": [
+      {
+        "name": "Olivia Johansson",
+        "phone": "070-694 66 10",
+        "email": "demo@exempel.se"
+      },
+      {
+        "name": "Vera El-Sayed",
+        "phone": "070-879 36 52",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  },
+  {
+    "id": "s-9B-21",
+    "name": "Linus Petersson",
+    "classId": "9B",
+    "birthDate": "2011-03-09",
+    "avatar": "LP",
+    "guardians": [
+      {
+        "name": "Karim Berg",
+        "phone": "070-924 96 43",
+        "email": "demo@exempel.se"
+      }
+    ],
+    "gender": "M"
+  }
+]

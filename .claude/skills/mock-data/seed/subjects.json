@@ -1,0 +1,92 @@
+[
+  {
+    "code": "MA",
+    "name": "Matematik",
+    "color": "sky"
+  },
+  {
+    "code": "SV",
+    "name": "Svenska",
+    "color": "amber"
+  },
+  {
+    "code": "EN",
+    "name": "Engelska",
+    "color": "rose"
+  },
+  {
+    "code": "NO",
+    "name": "NO (Bi/Fy/Ke)",
+    "color": "emerald"
+  },
+  {
+    "code": "BI",
+    "name": "Biologi",
+    "color": "emerald"
+  },
+  {
+    "code": "FY",
+    "name": "Fysik",
+    "color": "violet"
+  },
+  {
+    "code": "KE",
+    "name": "Kemi",
+    "color": "fuchsia"
+  },
+  {
+    "code": "SO",
+    "name": "SO (Hi/Ge/Re/Sh)",
+    "color": "orange"
+  },
+  {
+    "code": "HI",
+    "name": "Historia",
+    "color": "orange"
+  },
+  {
+    "code": "GE",
+    "name": "Geografi",
+    "color": "lime"
+  },
+  {
+    "code": "RE",
+    "name": "Religion",
+    "color": "slate"
+  },
+  {
+    "code": "SH",
+    "name": "Samhällskunskap",
+    "color": "stone"
+  },
+  {
+    "code": "BD",
+    "name": "Bild",
+    "color": "pink"
+  },
+  {
+    "code": "MU",
+    "name": "Musik",
+    "color": "purple"
+  },
+  {
+    "code": "ID",
+    "name": "Idrott och hälsa",
+    "color": "teal"
+  },
+  {
+    "code": "SL",
+    "name": "Slöjd",
+    "color": "yellow"
+  },
+  {
+    "code": "HK",
+    "name": "Hem- och konsumentkunskap",
+    "color": "red"
+  },
+  {
+    "code": "TK",
+    "name": "Teknik",
+    "color": "indigo"
+  }
+]

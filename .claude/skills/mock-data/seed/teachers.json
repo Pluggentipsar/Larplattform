@@ -1,0 +1,332 @@
+[
+  {
+    "id": "t-anna",
+    "name": "Anna Lindqvist",
+    "subjects": [
+      "MA",
+      "NO",
+      "BI",
+      "FY",
+      "KE"
+    ],
+    "roles": [
+      "mentor",
+      "subject-teacher"
+    ],
+    "mentorClass": "4B",
+    "classes": [
+      "4A",
+      "4B",
+      "5A",
+      "7A"
+    ],
+    "avatar": "AL",
+    "role": "teacher"
+  },
+  {
+    "id": "t-johan",
+    "name": "Johan Sundberg",
+    "subjects": [
+      "SV",
+      "EN"
+    ],
+    "roles": [
+      "mentor",
+      "subject-teacher"
+    ],
+    "mentorClass": "4A",
+    "classes": [
+      "4A",
+      "4B",
+      "5A"
+    ],
+    "avatar": "JS",
+    "role": "teacher"
+  },
+  {
+    "id": "t-fatima",
+    "name": "Fatima Ahmed",
+    "subjects": [
+      "SO",
+      "HI",
+      "RE",
+      "SH"
+    ],
+    "roles": [
+      "subject-teacher",
+      "mentor"
+    ],
+    "mentorClass": "7A",
+    "classes": [
+      "7A",
+      "7B",
+      "8A",
+      "8B",
+      "9A"
+    ],
+    "avatar": "FA",
+    "role": "teacher"
+  },
+  {
+    "id": "t-david",
+    "name": "David Eriksson",
+    "subjects": [
+      "ID"
+    ],
+    "roles": [
+      "subject-teacher"
+    ],
+    "classes": [
+      "4A",
+      "4B",
+      "5A",
+      "5B",
+      "6A",
+      "6B",
+      "7A",
+      "7B",
+      "8A",
+      "8B",
+      "9A",
+      "9B"
+    ],
+    "avatar": "DE",
+    "role": "teacher"
+  },
+  {
+    "id": "t-karin",
+    "name": "Karin Berg",
+    "subjects": [
+      "EN",
+      "SV"
+    ],
+    "roles": [
+      "mentor",
+      "subject-teacher"
+    ],
+    "mentorClass": "8A",
+    "classes": [
+      "7A",
+      "7B",
+      "8A",
+      "8B",
+      "9A",
+      "9B"
+    ],
+    "avatar": "KB",
+    "role": "teacher"
+  },
+  {
+    "id": "t-marcus",
+    "name": "Marcus Wallin",
+    "subjects": [
+      "MA",
+      "FY",
+      "KE"
+    ],
+    "roles": [
+      "mentor",
+      "subject-teacher"
+    ],
+    "mentorClass": "9A",
+    "classes": [
+      "7A",
+      "8A",
+      "9A",
+      "9B"
+    ],
+    "avatar": "MW",
+    "role": "teacher"
+  },
+  {
+    "id": "t-elin",
+    "name": "Elin Sjöberg",
+    "subjects": [
+      "BI",
+      "GE"
+    ],
+    "roles": [
+      "mentor",
+      "subject-teacher"
+    ],
+    "mentorClass": "6A",
+    "classes": [
+      "6A",
+      "6B",
+      "7A",
+      "7B"
+    ],
+    "avatar": "ES",
+    "role": "teacher"
+  },
+  {
+    "id": "t-yusuf",
+    "name": "Yusuf El-Sayed",
+    "subjects": [
+      "MU"
+    ],
+    "roles": [
+      "subject-teacher"
+    ],
+    "classes": [
+      "4A",
+      "4B",
+      "5A",
+      "5B",
+      "6A",
+      "6B",
+      "7A",
+      "7B"
+    ],
+    "avatar": "YE",
+    "role": "teacher"
+  },
+  {
+    "id": "t-isabelle",
+    "name": "Isabelle Holm",
+    "subjects": [
+      "BD"
+    ],
+    "roles": [
+      "subject-teacher"
+    ],
+    "classes": [
+      "4A",
+      "4B",
+      "5A",
+      "5B",
+      "6A",
+      "6B",
+      "7A",
+      "7B",
+      "8A",
+      "8B"
+    ],
+    "avatar": "IH",
+    "role": "teacher"
+  },
+  {
+    "id": "t-petter",
+    "name": "Petter Lindgren",
+    "subjects": [
+      "SL",
+      "TK"
+    ],
+    "roles": [
+      "subject-teacher"
+    ],
+    "classes": [
+      "6A",
+      "6B",
+      "7A",
+      "7B",
+      "8A",
+      "8B",
+      "9A",
+      "9B"
+    ],
+    "avatar": "PL",
+    "role": "teacher"
+  },
+  {
+    "id": "t-maja",
+    "name": "Maja Petersson",
+    "subjects": [
+      "HK"
+    ],
+    "roles": [
+      "subject-teacher"
+    ],
+    "classes": [
+      "6A",
+      "6B",
+      "7A",
+      "7B",
+      "8A",
+      "8B"
+    ],
+    "avatar": "MP",
+    "role": "teacher"
+  },
+  {
+    "id": "t-noor",
+    "name": "Noor Khan",
+    "subjects": [
+      "MA",
+      "SV"
+    ],
+    "roles": [
+      "mentor",
+      "subject-teacher"
+    ],
+    "mentorClass": "5A",
+    "classes": [
+      "5A",
+      "5B",
+      "6A",
+      "6B"
+    ],
+    "avatar": "NK",
+    "role": "teacher"
+  },
+  {
+    "id": "t-felix",
+    "name": "Felix Lund",
+    "subjects": [
+      "EN"
+    ],
+    "roles": [
+      "subject-teacher"
+    ],
+    "classes": [
+      "4A",
+      "4B",
+      "5A",
+      "5B",
+      "6A"
+    ],
+    "avatar": "FL",
+    "role": "teacher"
+  },
+  {
+    "id": "t-linnea",
+    "name": "Linnéa Hellström",
+    "subjects": [
+      "SV",
+      "SO"
+    ],
+    "roles": [
+      "mentor",
+      "subject-teacher"
+    ],
+    "mentorClass": "7B",
+    "classes": [
+      "7A",
+      "7B",
+      "8A"
+    ],
+    "avatar": "LH",
+    "role": "teacher"
+  },
+  {
+    "id": "t-aram",
+    "name": "Aram Yilmaz",
+    "subjects": [
+      "NO",
+      "BI",
+      "KE"
+    ],
+    "roles": [
+      "subject-teacher",
+      "mentor"
+    ],
+    "mentorClass": "6B",
+    "classes": [
+      "5B",
+      "6A",
+      "6B"
+    ],
+    "avatar": "AY",
+    "role": "teacher"
+  }
+]

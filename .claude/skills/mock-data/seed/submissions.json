@@ -1,0 +1,6246 @@
+[
+  {
+    "id": "sub-1",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-1",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-2",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-2",
+    "status": "submitted",
+    "submittedAt": "2026-05-13T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-3",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-3",
+    "status": "submitted",
+    "submittedAt": "2026-05-12T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-4",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-4",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-5",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-5",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-6",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-6",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-7",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-7",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-8",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-8",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-9",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-9",
+    "status": "submitted",
+    "submittedAt": "2026-05-12T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-10",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-10",
+    "status": "submitted",
+    "submittedAt": "2026-05-13T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-11",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-11",
+    "status": "submitted",
+    "submittedAt": "2026-05-13T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-12",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-12",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-13",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-13",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-14",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-14",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-15",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-15",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-16",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-17",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-17",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-18",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-18",
+    "status": "submitted",
+    "submittedAt": "2026-05-13T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-19",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-19",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-20",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-20",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-21",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-21",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-22",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-12T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-23",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-23",
+    "status": "submitted",
+    "submittedAt": "2026-05-14T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-24",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-24",
+    "status": "submitted",
+    "submittedAt": "2026-05-12T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-25",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-25",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-26",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-26",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-27",
+    "assignmentId": "a-1",
+    "studentId": "s-4A-27",
+    "status": "submitted",
+    "submittedAt": "2026-05-12T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-28",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-1",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-29",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-2",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-30",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-3",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-31",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-4",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-32",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-5",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-33",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-6",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-34",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-7",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-35",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-8",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-36",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-9",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-37",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-10",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-38",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-11",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-39",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-12",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-40",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-13",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-41",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-14",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-42",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-15",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-43",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-44",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-17",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-45",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-18",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-46",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-19",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-47",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-20",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-48",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-21",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-49",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-50",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-23",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-51",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-24",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-52",
+    "assignmentId": "a-2",
+    "studentId": "s-4B-25",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-53",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-1",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-54",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-2",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-55",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-3",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-56",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-4",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-57",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-5",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-58",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-6",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-59",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-7",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-60",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-8",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-61",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-9",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-62",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-10",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-63",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-11",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-64",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-12",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-65",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-13",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-66",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-14",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-67",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-15",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-68",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-69",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-17",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-70",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-18",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-71",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-19",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-72",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-20",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-73",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-21",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-74",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-75",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-23",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-76",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-24",
+    "status": "submitted",
+    "submittedAt": "2026-05-14T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-77",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-25",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-78",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-26",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-79",
+    "assignmentId": "a-3",
+    "studentId": "s-4A-27",
+    "status": "submitted",
+    "submittedAt": "2026-05-14T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-80",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-1",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-81",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-2",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-82",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-3",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-83",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-4",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-84",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-5",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-85",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-6",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-86",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-7",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-87",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-8",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-88",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-9",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-89",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-10",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-90",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-11",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-91",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-12",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-92",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-13",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-93",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-14",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-94",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-15",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-95",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-96",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-17",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-97",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-18",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-98",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-19",
+    "status": "submitted",
+    "submittedAt": "2026-05-14T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-99",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-20",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-100",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-21",
+    "status": "submitted",
+    "submittedAt": "2026-05-13T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-101",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-14T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-102",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-23",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-103",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-24",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-104",
+    "assignmentId": "a-4",
+    "studentId": "s-4B-25",
+    "status": "submitted",
+    "submittedAt": "2026-05-13T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-105",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-1",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-106",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-2",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-107",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-3",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-108",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-4",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-109",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-5",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-110",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-6",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-111",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-7",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-112",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-8",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-113",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-9",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-114",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-10",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-115",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-11",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-116",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-12",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-117",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-13",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-118",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-14",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-119",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-15",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-120",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-121",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-17",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-122",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-18",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-123",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-19",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-124",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-20",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-125",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-21",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-126",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-127",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-23",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-128",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-24",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-129",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-25",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-130",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-26",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-131",
+    "assignmentId": "a-5",
+    "studentId": "s-4A-27",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-132",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-1",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-133",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-2",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-134",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-3",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-135",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-4",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-136",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-5",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-137",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-6",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-138",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-7",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-139",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-8",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-140",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-9",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-141",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-10",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-142",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-11",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-143",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-12",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-144",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-13",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-145",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-14",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-146",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-15",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-147",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-148",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-17",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-149",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-18",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-150",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-19",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-151",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-20",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-152",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-21",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-153",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-154",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-23",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-155",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-24",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-156",
+    "assignmentId": "a-6",
+    "studentId": "s-4B-25",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-157",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-1",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-158",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-2",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-159",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-3",
+    "status": "submitted",
+    "submittedAt": "2026-05-27T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-160",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-4",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-161",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-5",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-162",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-6",
+    "status": "submitted",
+    "submittedAt": "2026-05-27T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-163",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-7",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-164",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-8",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-165",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-9",
+    "status": "submitted",
+    "submittedAt": "2026-05-27T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-166",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-10",
+    "status": "submitted",
+    "submittedAt": "2026-05-27T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-167",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-11",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-168",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-12",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-169",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-13",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-170",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-14",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-171",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-15",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-172",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-173",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-17",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-174",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-18",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-175",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-19",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-176",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-20",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-177",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-21",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-178",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-179",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-23",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-180",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-24",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-181",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-25",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-182",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-26",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-183",
+    "assignmentId": "a-7",
+    "studentId": "s-4A-27",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-184",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-1",
+    "status": "submitted",
+    "submittedAt": "2026-05-13T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-185",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-2",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-186",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-3",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-187",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-4",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-188",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-5",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-189",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-6",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-190",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-7",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-191",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-8",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-192",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-9",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-193",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-10",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-194",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-11",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-195",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-12",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-196",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-13",
+    "status": "submitted",
+    "submittedAt": "2026-05-14T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-197",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-14",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-198",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-15",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-199",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-200",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-17",
+    "status": "submitted",
+    "submittedAt": "2026-05-13T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-201",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-18",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-202",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-19",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-203",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-20",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-204",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-21",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-205",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-13T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-206",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-23",
+    "status": "submitted",
+    "submittedAt": "2026-05-14T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-207",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-24",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-208",
+    "assignmentId": "a-8",
+    "studentId": "s-4B-25",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-209",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-1",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-210",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-2",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-211",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-3",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-212",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-4",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-213",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-5",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-214",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-6",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-215",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-7",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-216",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-8",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-217",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-9",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-218",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-10",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-219",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-11",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-220",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-12",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-221",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-13",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-222",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-14",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-223",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-15",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-224",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-225",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-17",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-226",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-18",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-227",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-19",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-228",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-20",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-229",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-21",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-230",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-231",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-23",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-232",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-24",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-233",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-25",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-234",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-26",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-235",
+    "assignmentId": "a-9",
+    "studentId": "s-4A-27",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-236",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-1",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-237",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-2",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-238",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-3",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-239",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-4",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-240",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-5",
+    "status": "submitted",
+    "submittedAt": "2026-05-26T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-241",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-6",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-242",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-7",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-243",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-8",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-244",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-9",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-245",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-10",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-246",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-11",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-247",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-12",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-248",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-13",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-249",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-14",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-250",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-15",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-251",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-26T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-252",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-17",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-253",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-18",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-254",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-19",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-255",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-20",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-256",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-21",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-257",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-258",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-23",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-259",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-24",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-260",
+    "assignmentId": "a-10",
+    "studentId": "s-4B-25",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-261",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-1",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-262",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-2",
+    "status": "submitted",
+    "submittedAt": "2026-05-14T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-263",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-3",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-264",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-4",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-265",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-5",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-266",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-6",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-267",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-7",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-268",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-8",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-269",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-9",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-270",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-10",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-271",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-11",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-272",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-12",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-273",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-13",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-274",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-14",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-275",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-15",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-276",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-277",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-17",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-278",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-18",
+    "status": "submitted",
+    "submittedAt": "2026-05-14T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-279",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-19",
+    "status": "submitted",
+    "submittedAt": "2026-05-14T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-280",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-20",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-281",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-21",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-282",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-22",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-283",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-23",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-284",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-24",
+    "status": "submitted",
+    "submittedAt": "2026-05-14T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-285",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-25",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-286",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-26",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-287",
+    "assignmentId": "a-11",
+    "studentId": "s-4A-27",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-288",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-1",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-289",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-2",
+    "status": "submitted",
+    "submittedAt": "2026-05-26T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-290",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-3",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-291",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-4",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-292",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-5",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-293",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-6",
+    "status": "submitted",
+    "submittedAt": "2026-05-26T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-294",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-7",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-295",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-8",
+    "status": "submitted",
+    "submittedAt": "2026-05-26T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-296",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-9",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-297",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-10",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-298",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-11",
+    "status": "submitted",
+    "submittedAt": "2026-05-25T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-299",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-12",
+    "status": "submitted",
+    "submittedAt": "2026-05-25T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-300",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-13",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-301",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-14",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-302",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-15",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-303",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-304",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-17",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-305",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-18",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-306",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-19",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-307",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-20",
+    "status": "submitted",
+    "submittedAt": "2026-05-27T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-308",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-21",
+    "status": "submitted",
+    "submittedAt": "2026-05-25T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-309",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-310",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-23",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-311",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-24",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-312",
+    "assignmentId": "a-12",
+    "studentId": "s-4B-25",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-313",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-1",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-314",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-2",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-315",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-3",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-316",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-4",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-317",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-5",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-318",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-6",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-319",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-7",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-320",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-8",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-321",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-9",
+    "status": "submitted",
+    "submittedAt": "2026-05-26T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-322",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-10",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-323",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-11",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-324",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-12",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-325",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-13",
+    "status": "submitted",
+    "submittedAt": "2026-05-26T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-326",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-14",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-327",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-15",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-328",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-26T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-329",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-17",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-330",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-18",
+    "status": "submitted",
+    "submittedAt": "2026-05-26T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-331",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-19",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-332",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-20",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-333",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-21",
+    "status": "submitted",
+    "submittedAt": "2026-05-26T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-334",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-335",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-23",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-336",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-24",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-337",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-25",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-338",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-26",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-339",
+    "assignmentId": "a-13",
+    "studentId": "s-4A-27",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-340",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-1",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-341",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-2",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-342",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-3",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-343",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-4",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-344",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-5",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-345",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-6",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-346",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-7",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-347",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-8",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-348",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-9",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-349",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-10",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-350",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-11",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-351",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-12",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-352",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-13",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-353",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-14",
+    "status": "submitted",
+    "submittedAt": "2026-05-14T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-354",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-15",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-355",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-16",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-356",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-17",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-357",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-18",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-358",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-19",
+    "status": "submitted",
+    "submittedAt": "2026-05-14T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-359",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-20",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-360",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-21",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-361",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-362",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-23",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-363",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-24",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-364",
+    "assignmentId": "a-14",
+    "studentId": "s-4B-25",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-365",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-1",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-366",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-2",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-367",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-3",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-368",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-4",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-369",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-5",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-370",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-6",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-371",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-7",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-372",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-8",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-373",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-9",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-374",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-10",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-375",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-11",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-376",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-12",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-377",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-13",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-378",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-14",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-379",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-15",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-380",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-381",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-17",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-382",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-18",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-383",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-19",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-384",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-20",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-385",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-21",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-386",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-22",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-387",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-23",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-388",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-24",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-389",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-25",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-390",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-26",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-391",
+    "assignmentId": "a-15",
+    "studentId": "s-4A-27",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-392",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-1",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-393",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-2",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-394",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-3",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-395",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-4",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-396",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-5",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-397",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-6",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-398",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-7",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-399",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-8",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-400",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-9",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-401",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-10",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-402",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-11",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-403",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-12",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-404",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-13",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-405",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-14",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-406",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-15",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-407",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-408",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-17",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-409",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-18",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-410",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-19",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-411",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-20",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-412",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-21",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-413",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-414",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-23",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-415",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-24",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-416",
+    "assignmentId": "a-16",
+    "studentId": "s-4B-25",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-417",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-1",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-418",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-2",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-419",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-3",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-420",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-4",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-421",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-5",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-422",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-6",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-423",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-7",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-424",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-8",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-425",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-9",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-426",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-10",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-427",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-11",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-428",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-12",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-429",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-13",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-430",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-14",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-431",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-15",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-432",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-433",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-17",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-434",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-18",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-435",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-19",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-436",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-20",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-437",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-21",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-438",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-22",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-439",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-23",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-440",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-24",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-441",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-25",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-442",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-26",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-443",
+    "assignmentId": "a-17",
+    "studentId": "s-4A-27",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-444",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-1",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-445",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-2",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-446",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-3",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-447",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-4",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-448",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-5",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-449",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-6",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-450",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-7",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-451",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-8",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-452",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-9",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-453",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-10",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-454",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-11",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-455",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-12",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-456",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-13",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-457",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-14",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-458",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-15",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-459",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-460",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-17",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-461",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-18",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-462",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-19",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-463",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-20",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-464",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-21",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-465",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-466",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-23",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-467",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-24",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-468",
+    "assignmentId": "a-18",
+    "studentId": "s-4B-25",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-469",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-1",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-470",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-2",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-471",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-3",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-472",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-4",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-473",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-5",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-474",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-6",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-475",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-7",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-476",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-8",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-477",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-9",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-478",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-10",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-479",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-11",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-480",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-12",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-481",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-13",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-482",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-14",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-483",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-15",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-484",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-485",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-17",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-486",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-18",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-487",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-19",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-488",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-20",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-489",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-21",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-490",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-491",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-23",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-492",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-24",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-493",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-25",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-494",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-26",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-495",
+    "assignmentId": "a-19",
+    "studentId": "s-4A-27",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-496",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-1",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-497",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-2",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-498",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-3",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-499",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-4",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-500",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-5",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-501",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-6",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-502",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-7",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-503",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-8",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-504",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-9",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-505",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-10",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-506",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-11",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-507",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-12",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-508",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-13",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-509",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-14",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-510",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-15",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-511",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-512",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-17",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-513",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-18",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-514",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-19",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-515",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-20",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-516",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-21",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-517",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-518",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-23",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-519",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-24",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-520",
+    "assignmentId": "a-20",
+    "studentId": "s-4B-25",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-521",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-1",
+    "status": "submitted",
+    "submittedAt": "2026-05-11T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-522",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-2",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-523",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-3",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-524",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-4",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-525",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-5",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-526",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-6",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-527",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-7",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-528",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-8",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-529",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-9",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-530",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-10",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-531",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-11",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-532",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-12",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-533",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-13",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-534",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-14",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-535",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-15",
+    "status": "submitted",
+    "submittedAt": "2026-05-12T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-536",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-537",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-17",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-538",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-18",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-539",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-19",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-540",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-20",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-541",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-21",
+    "status": "submitted",
+    "submittedAt": "2026-05-11T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-542",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-14T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-543",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-23",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-544",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-24",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-545",
+    "assignmentId": "a-21",
+    "studentId": "s-7A-25",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-546",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-1",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-547",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-2",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-548",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-3",
+    "status": "submitted",
+    "submittedAt": "2026-05-26T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-549",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-4",
+    "status": "submitted",
+    "submittedAt": "2026-05-28T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-550",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-5",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-551",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-6",
+    "status": "submitted",
+    "submittedAt": "2026-05-28T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-552",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-7",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-553",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-8",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-554",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-9",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-555",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-10",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-556",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-11",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-557",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-12",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-558",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-13",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-559",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-14",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-560",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-15",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-561",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-16",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-562",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-17",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-563",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-18",
+    "status": "submitted",
+    "submittedAt": "2026-05-26T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-564",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-19",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-565",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-20",
+    "status": "submitted",
+    "submittedAt": "2026-05-25T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-566",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-21",
+    "status": "submitted",
+    "submittedAt": "2026-05-25T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-567",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-22",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-568",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-23",
+    "status": "submitted",
+    "submittedAt": "2026-05-26T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-569",
+    "assignmentId": "a-22",
+    "studentId": "s-8A-24",
+    "status": "submitted",
+    "submittedAt": "2026-05-27T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-570",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-1",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-571",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-2",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-572",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-3",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-573",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-4",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-574",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-5",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-575",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-6",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-576",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-7",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-577",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-8",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-578",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-9",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-579",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-10",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-580",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-11",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-581",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-12",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-582",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-13",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-583",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-14",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-584",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-15",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-585",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-586",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-17",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-587",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-18",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-588",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-19",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-589",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-20",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-590",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-21",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-591",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-592",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-23",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-593",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-24",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-594",
+    "assignmentId": "a-23",
+    "studentId": "s-7A-25",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-595",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-1",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-596",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-2",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-597",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-3",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-598",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-4",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-599",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-5",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-600",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-6",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-601",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-7",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-602",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-8",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-603",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-9",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-604",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-10",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-605",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-11",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-606",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-12",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-607",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-13",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-608",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-14",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-609",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-15",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-610",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-16",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-611",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-17",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-612",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-18",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-613",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-19",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-614",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-20",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-615",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-21",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-616",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-617",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-23",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-618",
+    "assignmentId": "a-24",
+    "studentId": "s-8A-24",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-619",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-1",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-620",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-2",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-621",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-3",
+    "status": "submitted",
+    "submittedAt": "2026-05-25T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-622",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-4",
+    "status": "submitted",
+    "submittedAt": "2026-05-25T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-623",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-5",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-624",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-6",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-625",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-7",
+    "status": "submitted",
+    "submittedAt": "2026-05-25T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-626",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-8",
+    "status": "submitted",
+    "submittedAt": "2026-05-25T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-627",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-9",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-628",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-10",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-629",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-11",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-630",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-12",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-631",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-13",
+    "status": "submitted",
+    "submittedAt": "2026-05-25T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-632",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-14",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-633",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-15",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-634",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-25T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-635",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-17",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-636",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-18",
+    "status": "submitted",
+    "submittedAt": "2026-05-25T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-637",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-19",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-638",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-20",
+    "status": "submitted",
+    "submittedAt": "2026-05-21T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-639",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-21",
+    "status": "submitted",
+    "submittedAt": "2026-05-22T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-640",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-641",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-23",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-642",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-24",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-643",
+    "assignmentId": "a-25",
+    "studentId": "s-7A-25",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-644",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-1",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-645",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-2",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-646",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-3",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-647",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-4",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-648",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-5",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-649",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-6",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-650",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-7",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-651",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-8",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-652",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-9",
+    "status": "submitted",
+    "submittedAt": "2026-05-17T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-653",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-10",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-654",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-11",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-655",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-12",
+    "status": "submitted",
+    "submittedAt": "2026-05-16T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-656",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-13",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-657",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-14",
+    "status": "submitted",
+    "submittedAt": "2026-05-18T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-658",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-15",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-659",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-660",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-17",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": true,
+    "grade": "B",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-661",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-18",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-662",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-19",
+    "status": "submitted",
+    "submittedAt": "2026-05-15T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-663",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-20",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-664",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-21",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-665",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-22",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-666",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-23",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-667",
+    "assignmentId": "a-26",
+    "studentId": "s-8A-24",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-668",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-1",
+    "status": "submitted",
+    "submittedAt": "2026-05-29T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-669",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-2",
+    "status": "submitted",
+    "submittedAt": "2026-05-12T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-670",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-3",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-671",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-4",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-672",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-5",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-673",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-6",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-674",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-7",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-675",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-8",
+    "status": "submitted",
+    "submittedAt": "2026-06-01T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-676",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-9",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-677",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-10",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-678",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-11",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-679",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-12",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-680",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-13",
+    "status": "submitted",
+    "submittedAt": "2026-05-30T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-681",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-14",
+    "status": "submitted",
+    "submittedAt": "2026-05-30T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-682",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-15",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-683",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-16",
+    "status": "submitted",
+    "submittedAt": "2026-05-12T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-684",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-17",
+    "status": "submitted",
+    "submittedAt": "2026-05-27T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-685",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-18",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-686",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-19",
+    "status": "submitted",
+    "submittedAt": "2026-05-23T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Bra jobbat!"
+  },
+  {
+    "id": "sub-687",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-20",
+    "status": "submitted",
+    "submittedAt": "2026-06-01T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-688",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-21",
+    "status": "submitted",
+    "submittedAt": "2026-05-30T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-689",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-22",
+    "status": "submitted",
+    "submittedAt": "2026-05-27T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-690",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-23",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-691",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-24",
+    "status": "submitted",
+    "submittedAt": "2026-05-24T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-692",
+    "assignmentId": "a-27",
+    "studentId": "s-7A-25",
+    "status": "submitted",
+    "submittedAt": "2026-05-25T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-693",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-1",
+    "status": "submitted",
+    "submittedAt": "2026-06-08T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-694",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-2",
+    "status": "submitted",
+    "submittedAt": "2026-05-20T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-695",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-3",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-696",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-4",
+    "status": "submitted",
+    "submittedAt": "2026-05-30T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-697",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-5",
+    "status": "submitted",
+    "submittedAt": "2026-05-25T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-698",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-6",
+    "status": "submitted",
+    "submittedAt": "2026-06-04T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-699",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-7",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-700",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-8",
+    "status": "submitted",
+    "submittedAt": "2026-06-02T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-701",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-9",
+    "status": "submitted",
+    "submittedAt": "2026-05-29T00:00:00.000Z",
+    "graded": true,
+    "grade": "A",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-702",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-10",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-703",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-11",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-704",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-12",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-705",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-13",
+    "status": "submitted",
+    "submittedAt": "2026-05-19T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  },
+  {
+    "id": "sub-706",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-14",
+    "status": "submitted",
+    "submittedAt": "2026-05-27T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-707",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-15",
+    "status": "submitted",
+    "submittedAt": "2026-05-25T00:00:00.000Z",
+    "graded": true,
+    "grade": "D",
+    "feedback": "Visar god förståelse. Tänk på att visa mellansteg."
+  },
+  {
+    "id": "sub-708",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-16",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-709",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-17",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-710",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-18",
+    "status": "not-submitted"
+  },
+  {
+    "id": "sub-711",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-19",
+    "status": "submitted",
+    "submittedAt": "2026-06-06T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-712",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-20",
+    "status": "submitted",
+    "submittedAt": "2026-05-26T00:00:00.000Z",
+    "graded": true,
+    "grade": "E",
+    "feedback": "Mycket bra arbete med tydliga resonemang."
+  },
+  {
+    "id": "sub-713",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-21",
+    "status": "submitted",
+    "submittedAt": "2026-05-29T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-714",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-22",
+    "status": "submitted",
+    "submittedAt": "2026-06-05T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-715",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-23",
+    "status": "submitted",
+    "submittedAt": "2026-05-26T00:00:00.000Z",
+    "graded": false,
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "sub-716",
+    "assignmentId": "a-28",
+    "studentId": "s-8A-24",
+    "status": "submitted",
+    "submittedAt": "2026-05-29T00:00:00.000Z",
+    "graded": true,
+    "grade": "C",
+    "feedback": "Du har koll på grunderna. Utmana dig själv lite mer nästa gång."
+  }
+]
